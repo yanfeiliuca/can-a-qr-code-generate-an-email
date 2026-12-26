@@ -59,11 +59,11 @@ export function EmailQR({t}:{t:Words}){
   recipient.current?.focus();
  }
  const locked=busy||saving;
- const disabled=!validEmail(draft.recipient);
+ const disabled=!draft.recipient.trim();
  return <>
  <ToolFrame id="email-qr" className="mailer">
- <div data-capability="email-qr" data-operation="generate" data-error={error||undefined} data-shipsite-sample={isSample?"true":undefined} data-state={busy?'working':error?'error':result&&!stale?'result':'idle'}>
- <div className={'compose'+(result?' paired':'')} data-tool-id="email-qr" data-tool="email-qr" data-shipsite-sample={isSample?'true':undefined} data-error={error||undefined}>
+ <div data-tool-id="email-qr" data-tool="email-qr" data-capability="email-qr" data-operation="generate" data-error={error||undefined} data-shipsite-sample={isSample?"true":undefined} data-state={busy?'working':error?'error':result&&!stale?'success':'idle'}>
+ <div className={'compose'+(result?' paired':'')}>
  <form noValidate onSubmit={e=>{e.preventDefault();void run(draft,isSample)}}>
  <Field label={t.recipient} htmlFor="recipient"><input ref={recipient} id="recipient" name="recipient" data-tool-input="recipient" type="email" required disabled={locked} placeholder={t.placeholder} value={draft.recipient} onChange={e=>edit('recipient',e.target.value)} aria-invalid={error==='invalid'}/></Field>
  {error==='invalid'&&<p data-tool-output="email-qr" role="alert">{t.invalid}</p>}
@@ -72,7 +72,7 @@ export function EmailQR({t}:{t:Words}){
  <Field label={t.body} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={locked} value={draft.body} onChange={e=>edit('body',e.target.value)}/></Field>
  </details>
  {error && error!=='invalid'&&<p role="alert" data-tool-output="email-qr">{t[error as 'capacity'|'load'|'failed']}</p>}
- <PrimaryAction type="submit" data-tool-run="email-qr" aria-disabled={disabled||locked} aria-busy={busy}>{busy?t.working:disabled?t.missing:t.start}</PrimaryAction>
+ <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" aria-disabled={disabled||locked} aria-busy={busy}>{busy?t.working:disabled?t.missing:t.start}</PrimaryAction>
  <p className="hint">{t.hint}</p>
  </form>
  {result&&<div className="proof" data-tool-output="email-qr" data-state="result" ref={output}>

@@ -208,6 +208,12 @@ export default {
     if(new URL(request.url).pathname.startsWith('/api/')){
       const answer=await handleShipsiteRelay(request,env) || await handleShipsiteAuth(request,env) || await siteApi(request,env);
       if(answer)return answer;
+      // The bridge handler declines requests when no credentials are bound.
+      const path=new URL(request.url).pathname;
+      const options={headers:{'Cache-Control':'no-store'}};
+      if(path==='/api/auth/config')return Response.json({enabled:false,configured:false},options);
+      if(path==='/api/auth/me')return Response.json({signedIn:false},options);
+      return Response.json({error:'not_found'},{...options,status:404});
     }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
