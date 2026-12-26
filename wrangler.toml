@@ -1,0 +1,78 @@
+name = "can-a-qr-code-generate-an-email"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-1f3a2149-ae7-can-a-qr-code-g.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "can-a-qr-code-generate-an-email-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-1f3a2149-ae7-can-a-qr-code-g.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[env.production]
+name = "can-a-qr-code-generate-an-email"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-1f3a2149-ae7-can-a-qr-code-g.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "email-qr-1f3a2149-production"
+database_id = "f90d6d92-47af-40c7-91b2-6de48e2c823e"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "email-qr-1f3a2149-preview"
+database_id = "1d7e1c78-4cc5-444e-b696-5809c0417659"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "email-qr-1f3a2149-production"
+database_id = "f90d6d92-47af-40c7-91b2-6de48e2c823e"

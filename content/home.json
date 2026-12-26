@@ -1,0 +1,328 @@
+{
+  "title": "Can a QR Code Generate an Email? Free Email QR Code Tool",
+  "description": "Can a QR Code Generate an Email? Yes. Make a free code that opens a draft, download the PNG, and check a printed proof before ordering copies.",
+  "h1": "Email QR Code Tool",
+  "heroText": "Can a QR Code Generate an Email? Yes. A scan can open an email draft; the person scanning decides whether to send it. Make your first code free without an account.",
+  "ctas": [
+    {
+      "label": "Generate email QR code",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "See the print check",
+      "href": "/#print-check",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "Make your email QR code",
+      "body": "Start with the recipient address. Add a subject line and a plain-text message body only if they make the email easier for the customer to write.",
+      "steps": [
+        {
+          "title": "Choose one inbox",
+          "body": "Use the inbox responsible for replying to the request on the sign. Ask the person who checks it to confirm the spelling, especially if two aliases differ by a single character."
+        },
+        {
+          "title": "Give the message a purpose",
+          "body": "For a counter card about repairs, try the subject “Repair estimate” and the prompt “Item and issue:”. Leave room for the customer to describe the problem in their own words."
+        },
+        {
+          "title": "Save the artwork",
+          "body": "Scan the preview from your screen as a first check, then use the PNG download for the artwork you hand to the printer. Keep the original file rather than passing around a screenshot of the preview."
+        }
+      ]
+    },
+    {
+      "id": "print-check",
+      "title": "Check the printed proof",
+      "body": "Use the version your customer will see, printed at its intended size. A scan of a large image on a monitor tells you little about how it will read on a small package label.",
+      "steps": [
+        {
+          "title": "Start where a customer would",
+          "body": "Open your phone’s camera app and aim it at the proof from a comfortable distance. Follow the prompt to your mail app. For a test scan, stop at the draft so the recipient does not get a meaningless message."
+        },
+        {
+          "title": "Check each field",
+          "body": "Open the full To field rather than trusting a saved contact’s display name. Compare it and the two optional fields with the expected values beside your result. Check that anything you meant to leave blank is still blank."
+        },
+        {
+          "title": "Approve only the copy you checked",
+          "body": "Confirm the proof only when all fields match. If the draft is wrong, correct the input, regenerate the image, replace it in the artwork, and print another proof before approving the run."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What stays fixed",
+      "body": "A static QR code holds its own instructions. Changing the address here later does not update copies that are already in a shop window or in a customer’s hands.",
+      "items": [
+        {
+          "title": "Free use",
+          "body": "Generate up to 5 codes a day without an account. After that, confirm your email to continue free, up to 10 codes a day in total and 300 a month."
+        },
+        {
+          "title": "What counts",
+          "body": "Only successful generations count. A rejected entry does not use an allowance, and you can still download an existing result or check a proof after reaching the limit."
+        },
+        {
+          "title": "Where generation happens",
+          "body": "The tool makes the image in your browser without uploading the draft fields. See [how the site handles account and tool data](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Write for the reply",
+      "body": "Think about what staff need to do when the message lands. Let the printed sign explain the offer; reserve the draft for information that helps someone respond.",
+      "items": [
+        {
+          "title": "Counter card for a special order",
+          "body": "Ask for the product name and preferred pickup day. Do not imply a date is booked when a customer sends the email; a staff member still needs to check availability."
+        },
+        {
+          "title": "Pack-in card for missing parts",
+          "body": "Ask for the model and part number, and show where to find them on the package. Avoid asking a customer to type payment details into a support message."
+        },
+        {
+          "title": "Flyer for a venue inquiry",
+          "body": "Ask for the preferred date and approximate group size. With room for a second choice, staff can suggest an opening without first sending a separate question."
+        },
+        {
+          "title": "Sign for a trade quote",
+          "body": "Invite the customer to describe the work and name the town. Leave exact measurements for the follow-up if the customer is unlikely to know them while standing at the sign."
+        },
+        {
+          "title": "Card for a return request",
+          "body": "For an order inquiry, a reference number can help staff locate the purchase. Put the return deadline on the card rather than assuming people will remember it from a prefilled prompt."
+        },
+        {
+          "title": "Poster shared by multiple shops",
+          "body": "Give the customer a way to name the relevant location. A location cue matters when the same inbox serves several stores but fulfillment and opening hours differ."
+        }
+      ]
+    },
+    {
+      "id": "placement",
+      "title": "Place it for scanning",
+      "body": "Judge the placement from the customer’s side of the counter. A proof that works flat on your desk may sit at a different angle once the display is assembled.",
+      "items": [
+        {
+          "title": "Leave clear space",
+          "body": "Keep the white margin around the code free of borders, lettering, and trim marks. In a crowded layout, move the surrounding artwork rather than tightening the space against the pattern."
+        },
+        {
+          "title": "Keep it off the fold",
+          "body": "For a folded menu or carton, position the code entirely on one panel. Check how far the pattern sits from the crease after the piece has been folded."
+        },
+        {
+          "title": "Try the finished surface",
+          "body": "For a laminated card, tilt the sample under the actual counter lights. If glare hides parts of the pattern, change the placement before ordering more of the same finish."
+        },
+        {
+          "title": "Use the customer’s reach",
+          "body": "For a sign behind glass, stand where a visitor can actually hold a phone. If that position is too far away or forces an awkward angle, move the sign closer."
+        },
+        {
+          "title": "Protect it from fixtures",
+          "body": "Slide a sample into its holder or frame before approving it. A lip that covers one edge of the artwork may be invisible in the layout file but obvious on the installed sign."
+        },
+        {
+          "title": "Check the label after application",
+          "body": "If a label wraps around a bottle, test it on that bottle. A shape that reads on the loose backing may be much harder to see on a tight curve."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Find the failed step",
+      "body": "Note where the process stops: recognition, handoff, or the draft itself. Changing the artwork is useful only when the trouble is in the image or how it is presented.",
+      "items": [
+        {
+          "title": "Nothing is recognized",
+          "body": "Try another known working code with the same phone to check whether scanning works at all. If it does, compare the original screen preview with the printed copy under even light."
+        },
+        {
+          "title": "The screen works, paper does not",
+          "body": "Check the proof for smudges, missing edges, or softened detail. Ask for a larger test print before changing the wording; this isolates a sizing problem from an issue with the encoded content."
+        },
+        {
+          "title": "The phone offers no mail action",
+          "body": "Check whether that phone can open an ordinary email link elsewhere. A device without a compatible, configured email application may recognize the pattern without being able to compose a message."
+        },
+        {
+          "title": "An unexpected account opens",
+          "body": "Check the From field. It belongs to the person scanning and follows the account their device opens; it is separate from the destination you put in the code."
+        },
+        {
+          "title": "Text gets cut off",
+          "body": "Try a shorter version on the same device and compare it with a second phone. Some email applications handle prefilled text differently, so a successful test on your own phone is not universal."
+        },
+        {
+          "title": "The inbox does not receive mail",
+          "body": "If your proof checks out but you need to test delivery, send a separately labeled test message with permission from the inbox owner. Ask them to check sorting rules and spam folders."
+        },
+        {
+          "title": "The same mismatch keeps happening",
+          "body": "[Report a QR code problem](/contact/) with the phone and mail app you used, plus the expected and actual result. Leave out private addresses or message text."
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "Hand off the right file",
+      "body": "Treat the image and its placement in the artwork as two distinct things to approve. If you need to track batches across jobs, [compare the print-proof plans](/pricing/).",
+      "steps": [
+        {
+          "title": "Name the version",
+          "body": "Use a filename that identifies the piece and revision, such as counter-card-r2.png. If your shop has more than one location, add a location identifier so a colleague does not substitute the wrong artwork."
+        },
+        {
+          "title": "Send the exact placement",
+          "body": "Share the approved artwork with the image already positioned when possible. If someone else is laying it out, tell them which panel it belongs on and which way the piece will face on display."
+        },
+        {
+          "title": "Check the printer’s sample",
+          "body": "Ask for a finished sample before the full run when the material or production process is new. A desktop proof cannot show the effects of a shop’s final stock, coating, or cutting."
+        },
+        {
+          "title": "Record the approval",
+          "body": "Note the artwork revision, the device used, and the material checked. If an approver asks what passed last week, those details distinguish a real check from a file that was merely downloaded."
+        },
+        {
+          "title": "Separate superseded stock",
+          "body": "When a corrected run arrives, remove old cards from the counter and check the spares in storage. Also replace the artwork in the reorder folder so an older version does not come back into use."
+        }
+      ]
+    },
+    {
+      "id": "customer-context",
+      "title": "Set expectations on paper",
+      "body": "A small instruction beside the image tells a customer what will happen before they point a phone at it. Choose wording that makes sense without seeing the scanner’s prompt.",
+      "items": [
+        {
+          "title": "Name the destination’s purpose",
+          "body": "Write “Email us about this repair” rather than “Scan me.” The first tells the customer both how they will get in touch and which questions the inbox can answer."
+        },
+        {
+          "title": "Print a readable alternative",
+          "body": "Put the email address in readable type so people can copy it by hand. This helps when someone cannot use a camera or wants to email from a different device later."
+        },
+        {
+          "title": "State service timing separately",
+          "body": "If the inbox is checked only on business days, say so near the contact instruction. For urgent requests, tell customers which channel your business actually monitors at that time."
+        },
+        {
+          "title": "Skip private examples",
+          "body": "Anyone who can scan a public sign can see what the code contains. Use generic prompts instead of inserting somebody’s order details or personal information into shared artwork."
+        },
+        {
+          "title": "Decide if email fits",
+          "body": "If the customer needs to see live stock or complete a payment, direct them to the relevant web page instead. An email is useful when a person needs to read and respond to the request."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "How the format works",
+      "body": "A mailto link is an instruction to compose an email. The allowed form of the instruction is defined in [RFC 6068](https://www.rfc-editor.org/rfc/rfc6068) (read December 22, 2026).",
+      "items": [
+        {
+          "title": "Punctuation stays with the text",
+          "body": "Characters such as an ampersand in “Parts & service” need to be encoded as text rather than interpreted as separators in the link. Enter them as you want the customer to read them."
+        },
+        {
+          "title": "The image has a practical limit",
+          "body": "The [QR encoding documentation](https://github.com/soldair/node-qrcode) (read December 22, 2026) describes the relationship between data length and symbol size. A long paragraph can make a small label needlessly dense; put lengthy instructions in the surrounding artwork."
+        },
+        {
+          "title": "Who runs the site",
+          "body": "This is an independent site run by its owner. It is not affiliated with the brands it names."
+        }
+      ]
+    },
+    {
+      "id": "next-step",
+      "title": "Make your proof",
+      "body": "Have the address for this print job ready?"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I attach a file to the prefilled message?",
+      "answer": "No. If you need a photo or document, ask for it in the prompt. The customer can choose and attach their own file in their email application."
+    },
+    {
+      "question": "Can I use the same QR image on a flyer and a label?",
+      "answer": "Yes, if both pieces are meant for the same request. Check each layout separately: the same artwork may be reduced, cropped, or positioned differently in the two jobs."
+    },
+    {
+      "question": "What if our staff change but the inbox stays the same?",
+      "answer": "Use the existing artwork if the inbox still accepts mail and the printed instructions are current. Change who monitors the shared inbox through your email provider rather than changing the artwork for each staffing change."
+    },
+    {
+      "question": "Can I use this for a question that needs a signature?",
+      "answer": "Use a separate signing process if you need a signed form. A prefilled message can start the conversation, but it does not collect a signature or confirm the customer’s identity."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Can a QR Code Generate an Email",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Can a QR Code Generate an Email"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I attach a file to the prefilled message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. If you need a photo or document, ask for it in the prompt. The customer can choose and attach their own file in their email application."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the same QR image on a flyer and a label?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, if both pieces are meant for the same request. Check each layout separately: the same artwork may be reduced, cropped, or positioned differently in the two jobs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if our staff change but the inbox stays the same?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the existing artwork if the inbox still accepts mail and the printed instructions are current. Change who monitors the shared inbox through your email provider rather than changing the artwork for each staffing change."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use this for a question that needs a signature?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a separate signing process if you need a signed form. A prefilled message can start the conversation, but it does not collect a signature or confirm the customer’s identity."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

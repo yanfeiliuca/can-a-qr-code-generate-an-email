@@ -1,0 +1,9 @@
+{
+  "available": [
+    "/images/entities/uses-per-month.svg",
+    "/images/entities/batches-per-month.svg",
+    "/images/entities/proofs-per-batch.svg",
+    "/images/entities/record-retention.svg"
+  ],
+  "missing": []
+}

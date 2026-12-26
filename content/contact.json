@@ -1,0 +1,24 @@
+{
+  "title": "Can a QR Code Generate an Email | Contact",
+  "description": "Contact the owner about an email QR code result, a feature request, billing or privacy.",
+  "h1": "Contact",
+  "heroText": "Write to the owner using the form below. Include an address where you can receive a reply; there is no fixed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool-support",
+      "title": "Tool questions",
+      "body": "For a result that looks wrong, send sample input without private details, what you expected, and what happened when you scanned the print proof. For a feature request, tell us what you were trying to finish."
+    },
+    {
+      "id": "account-support",
+      "title": "Billing and privacy",
+      "body": "For a charge question, include the receipt reference and date, not card details. For a privacy request, identify the account and the information you want us to review under the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "support-scope",
+      "title": "What we can’t fix",
+      "body": "The site cannot repair [mail app setup problems](/) or confirm whether a recipient received your message."
+    }
+  ]
+}
