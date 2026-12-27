@@ -2,7 +2,7 @@
   "title": "Can a QR Code Generate an Email | Pricing",
   "description": "Compare the free email QR code tool with Proof for print reviews and Team for larger batches.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Make an email QR code for free without an account. Your draft stays on this device.",
+  "heroText": "Make an occasional code for free without an account. Your draft stays on this device.",
   "ctas": [
     {
       "label": "Make a free email QR code",
@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Free is available now. Proof and Team are coming soon. You cannot start a trial or buy a subscription yet.",
+      "body": "Free is available now. Proof and Team are coming soon. You cannot start a trial or buy a subscription yet. When paid plans launch, choose Proof to review print batches, or choose Team when you manage more jobs at once. Choose the billing period that suits your print schedule. Save 30% with yearly billing on either paid plan.",
       "items": [
         {
           "title": "Free",
@@ -23,12 +23,12 @@
         },
         {
           "title": "Proof — Coming soon",
-          "body": "Group proofs by print job. Recommended for ongoing print reviews. Or pay $83.88 billed yearly ($6.99 per month equivalent, saving 30%).",
+          "body": "Group proofs by print job. Recommended for ongoing print reviews. When Proof launches, new customers will get a 7-day free trial before monthly billing starts. Yearly: $83.88/year ($6.99 per month equivalent).",
           "price": "$9.99"
         },
         {
           "title": "Team — Coming soon",
-          "body": "Keep more print batches in review at the same time. Or pay $167.88 billed yearly ($13.99 per month equivalent, saving 30%).",
+          "body": "Keep more print batches in review at the same time. For recurring work across multiple print jobs. Yearly: $167.88/year ($13.99 per month equivalent).",
           "price": "$19.99"
         }
       ]

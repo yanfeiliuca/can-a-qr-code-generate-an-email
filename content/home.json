@@ -5,8 +5,8 @@
   "heroText": "Can a QR Code Generate an Email? Yes. A scan can open an email draft; the person scanning decides whether to send it. Make your first code free without an account.",
   "ctas": [
     {
-      "label": "Generate email QR code",
-      "href": "/#tool",
+      "label": "Add a recipient email",
+      "href": "#email-qr",
       "primary": true
     },
     {
