@@ -2,74 +2,41 @@
   "title": "Can a QR Code Generate an Email | Pricing",
   "description": "Compare the free email QR code tool with Proof for print reviews and Team for larger batches.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Make an occasional code for free, choose Proof to review print batches, or choose Team when you manage more jobs at once.",
+  "heroText": "Make an email QR code for free without an account. Your draft stays on this device.",
   "ctas": [
     {
       "label": "Make a free email QR code",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Start Proof trial",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "proof"
-    },
-    {
-      "label": "Choose Proof yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "proof_yearly"
-    },
-    {
-      "label": "Choose Team monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team"
-    },
-    {
-      "label": "Choose Team yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team_yearly"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Choose the billing period that suits your print schedule.",
+      "body": "Free is available now. Proof and Team are coming soon. You cannot start a trial or buy a subscription yet.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Five uses per day before email registration is required. Preview your code and export it as a PNG."
+          "body": "Preview your email QR code and export it as a PNG. Scan the printed code to check the recipient, subject and message before printing a full batch.",
+          "price": "$0"
         },
         {
-          "title": "Proof",
-          "body": "$0 today (regularly ~~$9.99~~). 7-day free trial for new customers, then $9.99 per month. Group proofs by print job."
+          "title": "Proof — Coming soon",
+          "body": "Group proofs by print job. Recommended for ongoing print reviews. Or pay $83.88 billed yearly ($6.99 per month equivalent, saving 30%).",
+          "price": "$9.99"
         },
         {
-          "title": "Proof",
-          "body": "$6.99 per month equivalent · save 30% · billed $83.88 yearly. Recommended for ongoing print reviews."
-        },
-        {
-          "title": "Team",
-          "body": "$19.99 a month. Keep more print batches in review at the same time."
-        },
-        {
-          "title": "Team",
-          "body": "$13.99 per month equivalent · save 30% · billed $167.88 yearly. For recurring work across multiple print jobs."
+          "title": "Team — Coming soon",
+          "body": "Keep more print batches in review at the same time. Or pay $167.88 billed yearly ($13.99 per month equivalent, saving 30%).",
+          "price": "$19.99"
         }
       ]
     },
     {
       "id": "compare",
       "title": "Compare plan limits",
-      "body": "Paid limits are the same on either billing period.",
+      "body": "The planned monthly limits for Proof and Team are the same for monthly and annual billing.",
       "table": {
         "columns": [
           "Allowance",

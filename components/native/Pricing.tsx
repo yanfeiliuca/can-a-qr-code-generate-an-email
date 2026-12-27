@@ -1,8 +1,17 @@
 import type {NativeRouteProps} from './registry';
 import {SiteHeader,SiteFooter} from '../site/SiteChrome';
-import {inline,Section,Faq} from '../Layout';
+import {inline,Section,Faq,Plans,PlanCard} from '../Layout';
 import {uiStringsFor} from '@/lib/ui-strings';
 export default function Pricing({config,route,content}:NativeRouteProps){
  const t=uiStringsFor(config.language);
- return <><SiteHeader config={config} route={route}/><main id="main" className="policy pricing"><div className="policy-title"><h1>{content.h1}</h1><p>{inline(content.heroText)}</p></div><div className="brief">{content.sections?.map(s=><Section key={s.id} id={s.id} title={s.title}>{inline(s.body)}</Section>)}<a href="/#tool">{t.toolName}</a>{content.faq?.length?<Faq items={content.faq}/>:null}</div></main><SiteFooter config={config}/></>
+ return <><SiteHeader config={config} route={route}/><main id="main" className="policy pricing"><div className="policy-title"><h1>{content.h1}</h1><p>{inline(content.heroText)}</p></div><div className="brief">{content.sections?.map(s=><Section key={s.id} id={s.id} title={s.title}><p>{inline(s.body)}</p>
+ {s.items?.length ? <Plans>{s.items.map((plan,i)=>
+   <PlanCard key={i} name={plan.title} price={plan.price} period={i ? 'per month' : undefined} terms={plan.body} featured={i===1}
+     action={i===0 ? <a href="/#email-qr">{t.toolName}</a> : undefined}/>
+ )}</Plans> : null}
+ {s.table && <div className="ss-scroll"><table>
+   <thead><tr>{s.table.columns.map(c=><th key={c} scope="col">{c}</th>)}</tr></thead>
+   <tbody>{s.table.rows.map(row=><tr key={row.cells[0]}>{row.cells.map((v,i)=>i ? <td key={i}>{v}</td> : <th key={i} scope="row">{v}</th>)}</tr>)}</tbody>
+ </table></div>}
+ </Section>)}{content.faq?.length?<Faq items={content.faq}/>:null}</div></main><SiteFooter config={config}/></>
 }
