@@ -1,11 +1,43 @@
 {
-  "title": "Can a QR Code Generate an Email | Pricing",
-  "description": "Compare the free email QR code tool with Proof for print reviews and Team for larger batches.",
+  "title": "Pricing: Free, Plus and Team Plans for Email QR Codes",
+  "description": "Make email QR codes free, or pay for saved batches and team sign-off. Plus is $5 a month, Team is $12 a month, with a 7-day trial on Plus.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Make an occasional code for free without an account. Your draft stays on this device.",
+  "heroText": "Free covers a single code from address to PNG. Plus is for one person who reprints labels, and Team is for repair businesses where several people sign off.",
   "ctas": [
     {
-      "label": "Make a free email QR code",
+      "label": "Start 7-day free trial",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Team monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Team yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Make a free code",
       "href": "/",
       "primary": false
     }
@@ -14,119 +46,141 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Free is available now. Proof and Team are coming soon. You cannot start a trial or buy a subscription yet. When paid plans launch, choose Proof to review print batches, or choose Team when you manage more jobs at once. Choose the billing period that suits your print schedule. Save 30% with yearly billing on either paid plan.",
+      "body": "Monthly billing is shown first; the yearly view sits behind the billing toggle.",
       "items": [
         {
-          "title": "Free",
-          "body": "Preview your email QR code and export it as a PNG. Scan the printed code to check the recipient, subject and message before printing a full batch.",
-          "price": "$0"
+          "title": "Free, $0",
+          "body": "For a one-off code. Recipient, subject and body, a preview and a watermark-free PNG. 5 uses a day; a free email sign-up keeps you going."
         },
         {
-          "title": "Proof — Coming soon",
-          "body": "Group proofs by print job. Recommended for ongoing print reviews. When Proof launches, new customers will get a 7-day free trial before monthly billing starts. Yearly: $83.88/year ($6.99 per month equivalent).",
-          "price": "$9.99"
+          "title": "Plus, $5 a month",
+          "body": "For one person who reprints labels. Your saved drafts are there next time, and you can do a whole batch from a pasted list. 7-day free trial for new customers."
         },
         {
-          "title": "Team — Coming soon",
-          "body": "Keep more print batches in review at the same time. For recurring work across multiple print jobs. Yearly: $167.88/year ($13.99 per month equivalent).",
-          "price": "$19.99"
+          "title": "Plus yearly, $4.17 a month",
+          "body": "Same as Plus, save 17%, billed $50 yearly."
+        },
+        {
+          "title": "Team, $12 a month",
+          "body": "For a repair business with several shops. A colleague approves the print check before it goes to the printer, and saved batches are shared across shops."
+        },
+        {
+          "title": "Team yearly, $10 a month",
+          "body": "Same as Team, save 17%, billed $120 yearly."
         }
       ]
     },
     {
       "id": "compare",
-      "title": "Compare plan limits",
-      "body": "The planned monthly limits for Proof and Team are the same for monthly and annual billing.",
+      "title": "What separates the plans",
+      "body": "Limits per plan.",
       "table": {
+        "caption": "Plan limits",
         "columns": [
-          "Allowance",
+          "Feature",
           "Free",
-          "Proof",
+          "Plus",
           "Team"
         ],
         "rows": [
           {
             "cells": [
-              "Uses per month",
-              "—",
-              "600",
-              "1200"
-            ]
+              "Codes per month",
+              "150",
+              "300",
+              "1500"
+            ],
+            "status": "working"
           },
           {
             "cells": [
-              "Batches per month",
-              "—",
-              "10",
-              "30"
-            ]
-          },
-          {
-            "cells": [
-              "Proofs per batch",
-              "—",
+              "Saved batches",
+              "None",
               "20",
-              "40"
-            ]
+              "100"
+            ],
+            "status": "working"
           },
           {
             "cells": [
-              "Record retention",
-              "—",
-              "90 days",
-              "180 days"
-            ]
+              "Seats",
+              "1",
+              "1",
+              "5"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Colleague approval",
+              "No",
+              "No",
+              "Yes"
+            ],
+            "status": "working"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-29"
       }
     },
     {
-      "id": "operator",
-      "title": "Site operator",
-      "body": "This is an independent site run by its owner."
+      "id": "trust",
+      "title": "Secure checkout",
+      "body": "Pay by card, Apple Pay, Google Pay or Link."
     }
   ],
   "faq": [
     {
-      "question": "How does renewal work?",
-      "answer": "Your subscription renews at the billing interval you select. See the [subscription terms](/terms/)."
+      "question": "When am I charged?",
+      "answer": "Plus starts with a 7-day free trial for new customers, and the checkout shows the charge date and renewal price before you pay. Other plans are charged at checkout and renew each month or year."
     },
     {
-      "question": "How do I stop renewal?",
-      "answer": "Cancel before your next charge to stop renewal. If you need help, [contact the owner](/contact/) with your receipt reference."
+      "question": "Can I cancel anytime?",
+      "answer": "Yes. Cancel from your account and the plan stays active to the end of the period you paid for, then stops renewing."
     },
     {
-      "question": "How do I request a refund?",
-      "answer": "Follow the [refund policy](/refund/) to request a review of a subscription charge."
+      "question": "Can I get a refund?",
+      "answer": "Refund eligibility and timing are in the [refund policy](/refund/). Write through the [contact page](/contact/) with your order details."
+    },
+    {
+      "question": "Do I need a plan to download a PNG?",
+      "answer": "No. A single code and its PNG stay free; paid plans are for repeat, batch and team work."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "How does renewal work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Your subscription renews at the billing interval you select. See the subscription terms."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I stop renewal?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Cancel before your next charge to stop renewal. If you need help, contact the owner with your receipt reference."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I request a refund?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Follow the refund policy to request a review of a subscription charge."
-        }
+        "@type": "SoftwareApplication",
+        "name": "Can a QR Code Generate an Email",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Plus",
+            "price": "5",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus yearly",
+            "price": "50",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Team",
+            "price": "12",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Team yearly",
+            "price": "120",
+            "priceCurrency": "USD"
+          }
+        ]
       }
     ]
   }

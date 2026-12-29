@@ -1,24 +1,61 @@
 {
-  "title": "Can a QR Code Generate an Email | Contact",
-  "description": "Contact the owner about an email QR code result, a feature request, billing or privacy.",
+  "title": "Can a QR Code Generate an Email: Contact",
+  "description": "Write to the site about a wrong result, a missing feature, a billing question or a privacy request, using the message form on this page.",
   "h1": "Contact",
-  "heroText": "Write to the owner using the form below. Include an address where you can receive a reply; there is no fixed response time.",
-  "ctas": [],
+  "heroText": "Use the message form on this page. Say which kind of message it is and what you did, so it can be acted on.",
+  "ctas": [
+    {
+      "label": "Back to the email QR tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "tool-support",
-      "title": "Tool questions",
-      "body": "For a result that looks wrong, send sample input without private details, what you expected, and what happened when you scanned the print proof. For a feature request, tell us what you were trying to finish."
+      "id": "wrong-result",
+      "title": "A result looks wrong",
+      "body": "Tell us what you typed in the recipient, subject line and message body, and what the email draft showed when you scanned it.",
+      "items": [
+        {
+          "title": "Include",
+          "body": "Your phone and mail app, and what you expected. For the repair request example, say which of the three parts opened differently."
+        },
+        {
+          "title": "Print proof",
+          "body": "If a printed code fails, say the print size. A PNG download on screen is not the same test as a print proof, and a screen scan can pass where paper fails."
+        }
+      ]
     },
     {
-      "id": "account-support",
-      "title": "Billing and privacy",
-      "body": "For a charge question, include the receipt reference and date, not card details. For a privacy request, identify the account and the information you want us to review under the [privacy policy](/privacy/)."
+      "id": "features-and-billing",
+      "title": "Features and billing",
+      "body": "Missing features, plan questions and charges each get a reply.",
+      "items": [
+        {
+          "title": "Missing feature",
+          "body": "Describe the job you were trying to do, not only the control you wanted."
+        },
+        {
+          "title": "Billing",
+          "body": "Name the plan and the charge date. Cancelling and refunds are explained on the [refunds page](/refund/)."
+        }
+      ]
     },
     {
-      "id": "support-scope",
-      "title": "What we can’t fix",
-      "body": "The site cannot repair [mail app setup problems](/) or confirm whether a recipient received your message."
+      "id": "privacy-requests",
+      "title": "Privacy requests",
+      "body": "For a question about your data or a deletion request, say so in the first line and the email you signed up with. The [privacy policy](/privacy/) says what is held."
+    },
+    {
+      "id": "cannot-help",
+      "title": "What we cannot help with",
+      "body": "We cannot read or change a code you printed, and we cannot recover messages sent from a mail app, since the site never sends email."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact",
+    "url": "https://site.example/contact/"
+  }
 }

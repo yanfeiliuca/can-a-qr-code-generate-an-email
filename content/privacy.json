@@ -1,34 +1,54 @@
 {
-  "title": "Privacy Policy — Can a QR Code Generate an Email",
-  "description": "Privacy Policy for Can a QR Code Generate an Email: data practices, commitments, and how to reach the operator.",
-  "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Can a QR Code Generate an Email. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Privacy Policy | Can a QR Code Generate an Email",
+  "description": "What Can a QR Code Generate an Email handles, how long it is kept, who processes it and how to ask for deletion.",
+  "h1": "Privacy policy",
+  "heroText": "Can a QR Code Generate an Email is an independent site run by its owner. It handles only what you give the tool, your sign-in email and checkout records.",
+  "ctas": [
+    {
+      "label": "Make an email QR code",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "what-we-handle",
+      "title": "What we handle",
+      "body": "Three kinds of information pass through the site.",
+      "items": [
+        {
+          "title": "What you type into the tool",
+          "body": "The recipient, subject and body are processed in your own browser to draw the code. They are used only for that request and are not kept unless you save them."
+        },
+        {
+          "title": "Account email",
+          "body": "If you sign up or sign in, your email is used for sign-in, purchases and the receipts and notices that go with them. It is kept while the account is open and deleted on request."
+        },
+        {
+          "title": "Payment details",
+          "body": "Checkout is hosted by a payment provider. Card details go to them and are never held by this site."
+        }
+      ]
     },
     {
       "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
+      "title": "Who processes it",
+      "body": "The sign-in provider handles account emails and the hosted payment provider handles payments. Your browser handles what you type into the tool."
     },
     {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
-    },
-    {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "cookies-rights",
+      "title": "Cookies and your rights",
+      "body": "The site uses only the cookies sign-in and checkout need, with no advertising or tracking cookies; see the [cookie policy](/cookies/).",
+      "items": [
+        {
+          "title": "Access and deletion",
+          "body": "You can ask what we hold, correct it or have it deleted. Write through the form on the [contact page](/contact/) and say which request you are making."
+        },
+        {
+          "title": "Independence",
+          "body": "This site is independent and not affiliated with any brand it names."
+        }
+      ]
     },
     {
       "id": "your-files",
@@ -39,7 +59,6 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-26"
+    "name": "Privacy policy"
   }
 }

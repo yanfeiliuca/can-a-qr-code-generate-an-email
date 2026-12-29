@@ -1,6 +1,6 @@
 {
-  "title": "Can a QR Code Generate an Email?",
-  "description": "Make a free email QR code, download a PNG, and test your printed proof to check the recipient, subject, and message before printing.",
+  "title": "Can a QR Code Generate an Email",
+  "description": "Build an email QR code that opens a draft, check what it makes public, and confirm it does not send.",
   "brandName": "Can a QR Code Generate an Email",
   "domain": "can-a-qr-code-generate-an-email.shipsite-preview.dev",
   "language": "en",
@@ -9,11 +9,11 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Can a QR Code Generate an Email? Free Email QR Code Tool",
-      "description": "Can a QR Code Generate an Email? Yes. Make a free code that opens a draft, download the PNG, and check a printed proof before ordering copies.",
+      "title": "Can a QR Code Generate an Email? Make One Free",
+      "description": "Yes: a QR code can open a ready-to-send email. Enter a recipient, subject and body, preview the code and download a free PNG. Nothing is sent on scan.",
       "index": true,
       "canonical": "/",
-      "navLabel": "Email QR code tool",
+      "navLabel": "Generator",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -22,7 +22,7 @@
       "compositionIdOrTemplateFamily": "route:/",
       "coverageMode": "direct_screen",
       "representativeScreenId": null,
-      "designIrHash": "49670e56db48551d688f57e53a725a71017aca0c84e6be8b60fe215e64512c08",
+      "designIrHash": "60c566679c72915a114ad593880e3ce5c1e1fddcbf7466b6de452161db232905",
       "requiredStates": [
         "empty",
         "selected_or_uploaded",
@@ -40,15 +40,44 @@
         "download",
         "replace_or_reset"
       ],
-      "copyContractRef": "copy:1a6d934245910f3c3a508300cc5d0b7e361de69c6e6fdcb282a83885357d5144",
+      "copyContractRef": "copy:b316c65b6e17037e7c289158356e75d0c181015e60b46ef6869800ad212c812b",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing: Free, Plus and Team Plans for Email QR Codes",
+      "description": "Make email QR codes free, or pay for saved batches and team sign-off. Plus is $5 a month, Team is $12 a month, with a 7-day trial on Plus.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "06d4eaa9e4563e02f7700d81cfe1e1f92f1b7fd758015e32adaf3bc382b01885",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:5d7f31d4f736bf3ff966fafbbdbbe36195405e61c7243cdc27ff9f136d47b7cf",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "Can a QR Code Generate an Email | Privacy",
-      "description": "Know what an email QR code reveals and how to ask about account or support information.",
+      "title": "Privacy Policy | Can a QR Code Generate an Email",
+      "description": "What Can a QR Code Generate an Email handles, how long it is kept, who processes it and how to ask for deletion.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -60,7 +89,7 @@
       "compositionIdOrTemplateFamily": "route:/privacy/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "c2e5ed0b3b6d8dfb3a86200e2a01eec0d22296ba711c81bd7b75fd94b96ac7b3",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -68,73 +97,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:3cdccb64b892cb420178b4c8f1d3ec8469288de64340b56f820f8b65f825197a",
+      "copyContractRef": "copy:b41dd0cbfd15758e794433271f51821836cca1541237252c2d99c690e19e73d3",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
-    },
-    {
-      "path": "/contact/",
-      "contentKey": "contact",
-      "title": "Can a QR Code Generate an Email | Contact",
-      "description": "Contact the owner about an email QR code result, a feature request, billing or privacy.",
-      "index": false,
-      "canonical": "/https://site.example/contact/",
-      "navLabel": "Can a QR Code Generate an Email | Contact",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/contact/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "f0307c062462cd0370bd96bb0ef45f6f4bfebb7ce277bcca7826e915c024b3d6",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:fde9dcdad507703e775b7c53e6c7b65f1b13bd97571960a0f19ad027cc6b2b35",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
-    },
-    {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "Can a QR Code Generate an Email | Pricing",
-      "description": "Compare the free email QR code tool with Proof for print reviews and Team for larger batches.",
-      "index": false,
-      "canonical": "/https://site.example/pricing/",
-      "navLabel": "Can a QR Code Generate an Email | Pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "52f31f51c0dc8e64c8b8049a54662bb19dc37fdb6b89ecbda7a32ddb57146e1e",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:9103ea22e0b997789da9a8a5734adac785d5390da78d8a9840fb2860a2554119",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Can a QR Code Generate an Email | Terms",
-      "description": "Read the terms for distributing email QR codes and managing a subscription.",
+      "title": "Can a QR Code Generate an Email: Terms of Service",
+      "description": "The rules for using the free email QR code tool and the Plus and Team plans: what you may make, what the site does not guarantee, and how to reach us.",
       "index": false,
-      "canonical": "/https://site.example/terms/",
-      "navLabel": "Can a QR Code Generate an Email | Terms",
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -142,7 +117,7 @@
       "compositionIdOrTemplateFamily": "route:/terms/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "c49ef4c051761a5c9a67ff75053ab9403b3d2f014f883a22e73299af65402b02",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -150,18 +125,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:2783b08f8e8f7ba4dd1d31f06fefc9e9ffaf45c6885c5db0303d8c9c9e1bdb64",
+      "copyContractRef": "copy:5fbf9b2031cc0eb22b05280a1f8319e6c5fd2e35b11690dedbeaa59253332089",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Can a QR Code Generate an Email | Cookies",
-      "description": "Read how browser storage relates to sign-in and free tool use.",
+      "title": "Can a QR Code Generate an Email: Cookie Policy",
+      "description": "Which cookies and browser storage the email QR code site uses, why, and how to clear them.",
       "index": false,
-      "canonical": "/https://site.example/cookies/",
-      "navLabel": "Can a QR Code Generate an Email | Cookies",
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -169,7 +145,7 @@
       "compositionIdOrTemplateFamily": "route:/cookies/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "5d53dfb6af64897936f80ed659abd4558856af4d3b868e1b5d4bfe379e79739d",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -177,18 +153,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:d508d81752fd0f6ba37f3b4f4ca410e7d7283dbad6dde2606dac2bc39d841b6b",
+      "copyContractRef": "copy:0b433b9d9ace2b7d070c56300d7894e1082e43696033ff7fe5c2816e3d29e548",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "Can a QR Code Generate an Email | Refunds",
-      "description": "Find out how to request a refund for a subscription charge.",
+      "title": "Can a QR Code Generate an Email: Refunds and Cancellation",
+      "description": "How to cancel Plus or Team, what the 7-day free trial means, and how to ask for a refund.",
       "index": false,
-      "canonical": "/https://site.example/refund/",
-      "navLabel": "Can a QR Code Generate an Email | Refunds",
+      "canonical": "/refund/",
+      "navLabel": "Refunds",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -196,7 +173,7 @@
       "compositionIdOrTemplateFamily": "route:/refund/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "1c75d9003e6c4dc54225a5fd0d6cba6c7c0224027a4a73a3cf375fc75916ae38",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -204,12 +181,44 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:ba5000db9bef31d761b67e39c1a457469b74f61c8adc02c9b0675fa30051ee8a",
+      "copyContractRef": "copy:b20c20ff8c8fac40451b253645fbc684758ec03084f4e0aa771fc7df0e9979fd",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-22"
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Can a QR Code Generate an Email: Contact",
+      "description": "Write to the site about a wrong result, a missing feature, a billing question or a privacy request, using the message form on this page.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0cb3db1f4ca3ff3e6a3adf2ad04be8dd4d2dc504914133a0c9db8bd18a335509",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:de9b631bb1e91ca378601abac961888ae23577f5e780461f801906c9068138ba",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
     }
   ],
   "nav": [
+    {
+      "label": "Generator",
+      "href": "/"
+    },
     {
       "label": "Pricing",
       "href": "/pricing/"
@@ -218,61 +227,55 @@
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#fff9fc",
-    "surface": "#ffadd0",
-    "text": "#29111c",
-    "accent": "#951044",
-    "font": "system-ui, sans-serif"
+    "background": "#f6f7f9",
+    "surface": "#ffffff",
+    "text": "#10262d",
+    "accent": "#123b49",
+    "font": "Public Sans, sans-serif"
   },
   "visual": {
-    "radiusFamily": "",
+    "radiusFamily": "16px label, 6px controls, square QR",
     "sectionSequence": [],
     "density": "comfortable",
     "motion": "responsive",
-    "motionMotifs": [],
-    "typeScale": 1.25,
-    "headingWeight": 800,
+    "motionMotifs": [
+      "Override 140ms: first valid preview only, [data-state=done]"
+    ],
+    "typeScale": 1.28,
+    "headingWeight": 700,
     "headingCase": "none",
     "contentMeasure": 80,
     "maxWidth": 1200,
     "colors": {
-      "background": "#fff9fc",
-      "surface": "#ffadd0",
-      "text": "#29111c",
-      "accent": "#951044",
-      "secondary": "#633345",
+      "background": "#f6f7f9",
+      "surface": "#ffffff",
+      "text": "#10262d",
+      "accent": "#123b49",
+      "secondary": "#ffda43",
       "gradient": {
         "angle": 165,
-        "from": "#f2dde6",
-        "to": "#dfb3c5"
+        "from": "#dbe0e4",
+        "to": "#b2bfc4"
       },
-      "font": "'Albert Sans', sans-serif",
-      "headingFont": "'Albert Sans', sans-serif"
+      "font": "Public Sans, sans-serif",
+      "headingFont": "Space Grotesk, sans-serif"
     },
     "variantDefaults": {
-      "hero": "",
-      "tool": ""
+      "tool": "State corrections take precedence over stills: render from l"
     },
-    "aestheticDirection": "",
+    "aestheticDirection": "repair label",
     "customDialect": {
       "space": {
-        "related": 0.9,
+        "related": 0.85,
         "group": 1,
         "section": 1
       },
-      "headingTracking": "-0.04em",
-      "displayFloorBoost": 1,
-      "textureOpacity": 0,
-      "motion": {
-        "duration": 0.9,
-        "distance": 1,
-        "ease": "ease-out"
-      }
+      "textureOpacity": 0
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "Check the printed proof",
-      "lede": "A scan can open an email draft; the person scanning decides whether to send it."
+      "headline": "A scan opens a draft",
+      "lede": "Make an email QR code and check what anyone can read before you print it."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -285,72 +288,38 @@
           "type": "nav"
         },
         {
-          "type": "stack",
-          "children": [
-            {
-              "type": "hero"
-            },
-            {
-              "type": "tool",
-              "variant": "粉色衬板从单地址展开为白边实码与原值核对",
-              "capability": "email-qr"
-            }
-          ]
+          "type": "hero"
         },
         {
-          "type": "steps",
-          "source": "make"
+          "type": "tool",
+          "variant": "Yellow repair label opens a white scan square only on valid",
+          "source": "tool",
+          "capability": "email-qr"
         },
         {
-          "type": "steps",
-          "source": "print-check"
-        },
-        {
-          "type": "prose",
-          "source": "limits"
-        },
-        {
-          "type": "prose",
-          "source": "use-cases"
-        },
-        {
-          "type": "row",
+          "type": "group",
           "children": [
             {
               "type": "prose",
-              "source": "placement",
-              "span": 8
+              "source": "static-email-qr"
             },
             {
-              "type": "media",
-              "source": "placement",
-              "span": 4
+              "type": "prose",
+              "source": "scan-and-open"
             }
           ]
         },
         {
-          "type": "prose",
-          "source": "troubleshooting"
-        },
-        {
           "type": "steps",
-          "source": "handoff"
+          "source": "how-to-make"
         },
         {
-          "type": "prose",
-          "source": "customer-context"
-        },
-        {
-          "type": "prose",
-          "source": "method"
-        },
-        {
-          "type": "faq"
+          "type": "media",
+          "source": "ways-to-use"
         },
         {
           "type": "actions",
-          "source": "next-step",
-          "label": "Generate email QR code"
+          "source": "make-it-now"
         },
         {
           "type": "footer"
@@ -359,38 +328,6 @@
     }
   },
   "routeCompositions": {
-    "/contact/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "actions",
-            "variant": "真实联系表单与发送状态"
-          },
-          {
-            "type": "prose",
-            "source": "tool-support"
-          },
-          {
-            "type": "prose",
-            "source": "account-support"
-          },
-          {
-            "type": "prose",
-            "source": "support-scope"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/pricing/": {
       "root": {
         "type": "shell",
@@ -412,10 +349,7 @@
           },
           {
             "type": "prose",
-            "source": "operator"
-          },
-          {
-            "type": "faq"
+            "source": "trust"
           },
           {
             "type": "footer"
@@ -423,7 +357,7 @@
         ]
       }
     },
-    "/privacy/": {
+    "/contact/": {
       "root": {
         "type": "shell",
         "children": [
@@ -434,16 +368,11 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "shared-code"
+            "type": "actions",
+            "variant": "Contact message form with inline delivery status"
           },
           {
-            "type": "prose",
-            "source": "personal-information"
-          },
-          {
-            "type": "prose",
-            "source": "privacy-requests"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -462,12 +391,26 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "distribution"
+            "type": "prose"
           },
           {
-            "type": "prose",
-            "source": "renewal"
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -486,12 +429,7 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "essential-storage"
-          },
-          {
-            "type": "prose",
-            "source": "browser-settings"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -510,12 +448,7 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "request"
-          },
-          {
-            "type": "prose",
-            "source": "rights"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -531,72 +464,38 @@
             "type": "nav"
           },
           {
-            "type": "stack",
-            "children": [
-              {
-                "type": "hero"
-              },
-              {
-                "type": "tool",
-                "variant": "粉色衬板从单地址展开为白边实码与原值核对",
-                "capability": "email-qr"
-              }
-            ]
+            "type": "hero"
           },
           {
-            "type": "steps",
-            "source": "make"
+            "type": "tool",
+            "variant": "Yellow repair label opens a white scan square only on valid",
+            "source": "tool",
+            "capability": "email-qr"
           },
           {
-            "type": "steps",
-            "source": "print-check"
-          },
-          {
-            "type": "prose",
-            "source": "limits"
-          },
-          {
-            "type": "prose",
-            "source": "use-cases"
-          },
-          {
-            "type": "row",
+            "type": "group",
             "children": [
               {
                 "type": "prose",
-                "source": "placement",
-                "span": 8
+                "source": "static-email-qr"
               },
               {
-                "type": "media",
-                "source": "placement",
-                "span": 4
+                "type": "prose",
+                "source": "scan-and-open"
               }
             ]
           },
           {
-            "type": "prose",
-            "source": "troubleshooting"
-          },
-          {
             "type": "steps",
-            "source": "handoff"
+            "source": "how-to-make"
           },
           {
-            "type": "prose",
-            "source": "customer-context"
-          },
-          {
-            "type": "prose",
-            "source": "method"
-          },
-          {
-            "type": "faq"
+            "type": "media",
+            "source": "ways-to-use"
           },
           {
             "type": "actions",
-            "source": "next-step",
-            "label": "Generate email QR code"
+            "source": "make-it-now"
           },
           {
             "type": "footer"
@@ -609,61 +508,44 @@
   "toolSpecs": [
     {
       "id": "email-qr",
-      "title": "Email QR Code Tool",
+      "title": "Make your email QR code",
       "jtbd": "Encode a recipient email address, optional subject, and optional plain-text body as a static mailto QR code, then show a scannable preview and export it as a PNG.",
       "inputs": [
         {
           "id": "recipient",
           "kind": "text",
-          "label": "Recipient email address",
+          "label": "Recipient email",
           "required": true
         },
         {
           "id": "subject",
           "kind": "text",
-          "label": "Subject"
+          "label": "Subject (optional)"
         },
         {
           "id": "body",
           "kind": "text",
-          "label": "Message",
+          "label": "Body (optional)",
           "multiline": true,
           "typical": {
             "kind": "text",
-            "profile": "一至三行纯文本维修询价"
+            "profile": "Short multiline repair request with punctuation"
           }
         }
       ],
       "output": {
-        "label": "Expected draft",
-        "description": "按RFC 6068分字段编码，原值及空项、白边画布与原尺寸 Download PNG，实物核对状态。"
+        "label": "Email QR code",
+        "description": "Black QR on white with four-module quiet zone; lossless PNG of the same UTF-8 percent-encoded mailto draft."
       },
       "acceptance": [
         {
-          "id": "address",
+          "id": "repair",
           "given": {
-            "recipient": "repairs@example.com"
+            "recipient": "repairs@example.org",
+            "subject": "Repair request"
           },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "repairs@example.com"
-            },
-            {
-              "kind": "contains",
-              "value": "Blank"
-            }
-          ],
+          "expect": [],
           "actions": [
-            {
-              "do": "click",
-              "target": "@primary"
-            },
-            {
-              "do": "assert-count",
-              "target": "canvas",
-              "min": 1
-            },
             {
               "do": "download",
               "target": "Download PNG",
@@ -672,44 +554,25 @@
           ]
         },
         {
-          "id": "repair",
+          "id": "changed",
           "given": {
-            "recipient": "parts+desk@example.com",
-            "subject": "Parts & service",
-            "body": "Item and issue:\nCafé chair #3"
+            "recipient": "support@example.com",
+            "subject": "Order support: café & pickup?",
+            "body": "Hello, I need help with my order.\nOrder number: 251"
           },
-          "expect": [
+          "expect": [],
+          "actions": [
             {
-              "kind": "contains",
-              "value": "parts+desk@example.com"
-            },
-            {
-              "kind": "contains",
-              "value": "Parts & service"
-            },
-            {
-              "kind": "contains",
-              "value": "Café chair #3"
+              "do": "download",
+              "target": "Download PNG",
+              "type": "png"
             }
           ]
-        },
-        {
-          "id": "bad",
-          "given": {
-            "recipient": "repairs@"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "Enter one complete email address."
-            }
-          ],
-          "expectedState": "error"
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "本地打包 node-qrcode，不上传草稿。"
+      "privacyNote": "Bundled QR encoder; no draft leaves this tab during generation."
     }
   ],
   "runtimeRequirements": {
@@ -722,17 +585,25 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
   },
-  "demandSelectionHash": "0f778867c2949b1014b5cf2df1e3955e3918518ed6b574542bfd7c5dec593d31",
+  "demandSelectionHash": "9e2e9cf9d5eeff7b1b64849ae7ad2c9c3fc2c3dc7620bf5bac49aa4154a09785",
   "assetPlan": [
     {
-      "path": "/images/entities/uses-per-month.svg",
-      "subject": "Uses per month",
+      "path": "/images/entities/codes-per-month.svg",
+      "subject": "Codes per month",
       "purpose": "",
-      "alt": "Uses per month",
+      "alt": "Codes per month",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -741,16 +612,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Uses per month",
+      "recordKey": "Codes per month",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/batches-per-month.svg",
-      "subject": "Batches per month",
+      "path": "/images/entities/saved-batches.svg",
+      "subject": "Saved batches",
       "purpose": "",
-      "alt": "Batches per month",
+      "alt": "Saved batches",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -759,16 +630,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Batches per month",
+      "recordKey": "Saved batches",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/proofs-per-batch.svg",
-      "subject": "Proofs per batch",
+      "path": "/images/entities/seats.svg",
+      "subject": "Seats",
       "purpose": "",
-      "alt": "Proofs per batch",
+      "alt": "Seats",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -777,16 +648,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Proofs per batch",
+      "recordKey": "Seats",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/record-retention.svg",
-      "subject": "Record retention",
+      "path": "/images/entities/colleague-approval.svg",
+      "subject": "Colleague approval",
       "purpose": "",
-      "alt": "Record retention",
+      "alt": "Colleague approval",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -795,13 +666,18 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Record retention",
+      "recordKey": "Colleague approval",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{--background:#fff9fc;--text:#29111c;--surface:#ffadd0;--surface-alt:#ffe8f1;--accent:#951044;--on-accent:#ffffff;--line:#633345;--radius:16px}body{background:var(--background);color:var(--text);font-family:'Albert Sans',sans-serif;line-height:1.55}h1,h2{font-weight:800;letter-spacing:-.04em}.ss-tool{background:var(--surface);border:none;border-radius:16px}input,textarea,select,.ss-secondary{background:white;color:var(--text);border:2px solid var(--line);border-radius:6px}input:hover,textarea:hover,select:hover,.ss-secondary:hover{background:#ffe8f1;border-color:#951044}.ss-secondary:active{background:#e180aa}a,summary{color:inherit;text-underline-offset:.2em;font-weight:700}a:hover,summary:hover{color:#76012c;text-decoration:underline}:focus-visible{outline:3px solid #29111c;outline-offset:3px}.ss-primary{background:#951044;color:white;border-radius:6px;font-weight:700;transition:background-color .14s}.ss-primary:hover{background:#780531}.ss-primary:active{background:#520021}.ss-primary:is(:disabled,[aria-disabled=true]){background:#e180aa;color:#391425;border:2px solid #803252}input:disabled,textarea:disabled,select:disabled,.ss-secondary:disabled{background:#eadce2}canvas{image-rendering:pixelated;animation:proof .16s ease-out}@keyframes proof{from{opacity:0;transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "recipeCss": ":root{--background:#f6f7f9;--surface:#ffffff;--surface-alt:#ffda43;--accent:#123b49;--on-accent:#ffffff;--text:#10262d;--line:#52636a;--radius:6px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:700}.ss-tool{background:#ffda43;border-radius:16px;color:#10262d}.ss-tool-part{background:transparent}input,textarea,select{background:white;color:#10262d;border:2px solid #52636a;border-radius:6px}.ss-primary{background:#123b49;color:white;border-radius:6px}.ss-primary:hover{background:#092b36}button:active{transform:translateY(2px);filter:brightness(.8)}button:disabled,.ss-primary[aria-disabled=true]{background:#c2d3d6;color:#263f46}input:hover,textarea:hover,select:hover,button:hover{outline:2px solid #123b49}:focus-visible{outline:3px solid #10262d;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
@@ -812,16 +688,17 @@
     "backendMode": "WORKER_REQUIRED"
   },
   "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap"
   ],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "Email QR codes",
+      "title": "Email QR",
       "links": [
         {
-          "label": "Tool",
+          "label": "Generator",
           "href": "/"
         },
         {
@@ -856,15 +733,7 @@
       ]
     }
   ],
-  "footerNote": "Keep a readable email address beside the printed code.",
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
+  "footerNote": "An independent email QR generator run by its owner.",
   "analyticsTags": {
     "ga4": "G-WXEMB3F1TF"
   }

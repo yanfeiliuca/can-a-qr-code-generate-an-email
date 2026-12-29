@@ -1,60 +1,77 @@
 {
-  "title": "Terms of Service — Can a QR Code Generate an Email",
-  "description": "Terms of Service for Can a QR Code Generate an Email: data practices, commitments, and how to reach the operator.",
-  "h1": "Terms of Service",
-  "heroText": "This page states the terms of service for Can a QR Code Generate an Email. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Can a QR Code Generate an Email: Terms of Service",
+  "description": "The rules for using the free email QR code tool and the Plus and Team plans: what you may make, what the site does not guarantee, and how to reach us.",
+  "h1": "Terms of service",
+  "heroText": "These terms cover the free email QR code tool and the paid Plus and Team plans. By using the site you agree to them.",
+  "ctas": [
+    {
+      "label": "Make an email QR code",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "id": "what-the-site-does",
+      "title": "What the site does",
+      "body": "The tool turns a recipient address, an optional subject line and an optional message body into a static mailto link QR code, and lets you download it as a PNG.",
+      "items": [
+        {
+          "title": "Nothing is sent",
+          "body": "Scanning the code opens an email draft in the scanner's own mail app. The site never sends the message, and the sender still presses send."
+        },
+        {
+          "title": "Independent site",
+          "body": "The site is run independently by its owner and is not affiliated with any email provider, phone maker or QR standards body."
+        }
+      ]
     },
     {
-      "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "id": "your-responsibilities",
+      "title": "Your responsibilities",
+      "body": "You decide what the code says and where it is used.",
+      "items": [
+        {
+          "title": "Lawful content",
+          "body": "Do not make codes that impersonate another person or business, collect messages for fraud or harassment, or point people to an address you do not control."
+        },
+        {
+          "title": "Check before you print",
+          "body": "Scan the finished code with a phone and confirm the draft shows the right recipient, subject and body before you print labels or signs. A downloaded PNG is not a print proof."
+        }
+      ]
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "id": "plans-and-payment",
+      "title": "Plans and payment",
+      "body": "Plus costs $5 a month or $50 a year, with a 7-day free trial for new customers. Team costs $12 a month or $120 a year.",
+      "items": [
+        {
+          "title": "Renewal",
+          "body": "Paid plans renew each period until cancelled. Cancelling stops the next charge; the details are on the [refunds page](/refund/) and the plan limits on the [pricing page](/pricing/)."
+        }
+      ]
     },
     {
-      "id": "termination",
-      "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
-    {
-      "id": "terms",
-      "title": "Terms",
-      "body": "By using Can a QR Code Generate an Email you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy."
-    },
-    {
-      "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
-    },
-    {
-      "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Can a QR Code Generate an Email or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
-    },
-    {
-      "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "id": "no-guarantees",
+      "title": "No guarantees",
+      "body": "The tool is provided as it is. Phones and mail apps differ in how they open a mailto link, so a code that works on one device can behave differently on another.",
+      "items": [
+        {
+          "title": "Liability",
+          "body": "To the extent the law allows, the site is not liable for lost messages, misprinted codes or business losses that follow from using a code."
+        },
+        {
+          "title": "Changes",
+          "body": "These terms may be updated. Continued use after an update means you accept the new version. Questions go through the [contact form](/contact/)."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Terms of Service",
-    "dateModified": "2026-12-26"
+    "name": "Terms of service",
+    "url": "https://site.example/terms/"
   }
 }

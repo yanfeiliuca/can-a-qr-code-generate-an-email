@@ -3,6 +3,7 @@ import {useState,useRef,useEffect} from 'react';
 import {ToolFrame,Field,PrimaryAction} from '@/components/Layout';
 import { ReviewInvitation } from '@/components/ToolResults';
 import {buildCanvas,validEmail,png,type Draft} from '@/lib/mail-qr';
+import {track} from '@/lib/shipsite-events';
 import type {uiStringsFor} from '@/lib/ui-strings';
 
 type Words=ReturnType<typeof uiStringsFor>['qr'];
@@ -17,7 +18,6 @@ export function EmailQR({t}:{t:Words}){
  const sample={recipient:t.sampleTo,subject:t.sampleSubject,body:t.sampleBody};
  const [draft,setDraft]=useState<Draft>({recipient:'',subject:'',body:''});
  const [result,setResult]=useState<Result>();
- const [backup,setBackup]=useState<{draft:Draft;result?:Result}>();
  const [example,setExample]=useState<HTMLCanvasElement>();
  const [checks,setChecks]=useState([false,false,false,false]);
  const [error,setError]=useState('');
@@ -25,70 +25,95 @@ export function EmailQR({t}:{t:Words}){
  const [saving,setSaving]=useState(false);
  const [saveError,setSaveError]=useState(false);
  const [delivered,setDelivered]=useState(false);
+ const [protect,setProtect]=useState(false);
  const recipient=useRef<HTMLInputElement>(null);
- const extra=useRef<HTMLDetailsElement>(null);
- const output=useRef<HTMLDivElement>(null);
+ const initialized=useRef(false);
+ const sequence=useRef(0);
+ const retry=useRef(false);
  const isSample=fields.every(k=>draft[k]===sample[k]);
- const stale=result && fields.some(k=>draft[k]!==result.draft[k]);
- useEffect(()=>{buildCanvas(sample).then(setExample).catch(()=>{})},[t]);
- function reset(){setError('');setChecks([false,false,false,false]);setSaveError(false);setDelivered(false)}
- function edit(key:keyof Draft,value:string){reset();setDraft({...draft,[key]:value})}
- async function run(input:Draft,exampleMode:boolean){
-  if(busy||saving)return;
-  reset();
-  if(!validEmail(input.recipient)){setError('invalid');recipient.current?.focus();return}
-  setBusy(true);
-  await new Promise<void>(done=>requestAnimationFrame(()=>done()));
+ const valid=validEmail(draft.recipient);
+ const current=result&&result.draft===draft;
+ const hasText=fields.some(k=>draft[k]);
+ useEffect(()=>{
+  if(initialized.current)return;
+  initialized.current=true;
+  void buildCanvas(sample).then(setExample).catch(()=>{});
+  const restored=fields.map(k=>(document.getElementById(k) as HTMLInputElement)?.value||'');
+  if(restored.some(Boolean)) change({recipient:restored[0],subject:restored[1],body:restored[2]});
+  else if(location.search==='?example=repair'&&!history.state?.qrTouched) change(sample);
+ },[]);
+ function change(next:Draft){
+  if(location.search==='?example=repair')history.replaceState({...history.state,qrTouched:true},'');
+  sequence.current++;
+  setDraft(next);setBusy(false);setError('');setChecks([false,false,false,false]);setSaveError(false);setDelivered(false);setProtect(false);retry.current=false;
+ }
+ useEffect(()=>{
+  if(!valid)return;
+  const timer=setTimeout(()=>{void prepare(draft)},100);
+  return ()=>clearTimeout(timer);
+ },[draft]);
+ async function prepare(input:Draft){
+  const id=++sequence.current;
+  setBusy(true);setError('');
   try{
    const canvas=await buildCanvas(input);
-   setResult({canvas,draft:input,sample:exampleMode});
-   requestAnimationFrame(()=>{if(output.current && output.current.getBoundingClientRect().bottom>window.innerHeight)output.current.scrollIntoView({block:'nearest'})});
-  }catch(e){setError(e instanceof Error && ['capacity','load'].includes(e.message)?e.message:'failed')}
-  finally{setBusy(false)}
+   if(sequence.current!==id)return;
+   const built={canvas,draft:input,sample:fields.every(k=>input[k]===sample[k])};
+   setResult(built);return built;
+  }catch(e){if(sequence.current===id)setError(e instanceof Error && ['capacity','load'].includes(e.message)?e.message:'failed')}
+  finally{if(sequence.current===id)setBusy(false)}
  }
  async function save(){
-  if(!result||saving||stale)return;
+  if(saving)return;
+  if(!valid){setError('invalid');recipient.current?.focus();return}
+  const tags={tool:'email-qr',capability:'email-qr',operation:'generate',format:'png'};
+  if(!isSample)track('task_start',{...tags,...(retry.current?{retry:true}:{})});
   setSaving(true);setSaveError(false);
-  try{await png(result.canvas);setDelivered(!result.sample)}catch{setSaveError(true)}finally{setSaving(false)}
+  let generated=false;
+  try{
+   const code=current?result:await prepare(draft);
+   if(!code)throw Error('encode');
+   generated=true;await png(code.canvas);setDelivered(true);
+   if(!isSample)track('task_complete',tags);retry.current=false;
+  }catch{
+   if(generated)setSaveError(true);
+   if(!isSample)track('task_error',{...tags,reason:generated?'png':'encode'});retry.current=true;
+  }finally{setSaving(false)}
  }
- function toggleExample(){
-  reset();
-  if(backup){setDraft(backup.draft);setResult(backup.result);setBackup(undefined)}
-  else{setBackup({draft,result});setDraft(sample);setResult(undefined);void run(sample,true)}
-  if(extra.current)extra.current.open=true;
-  recipient.current?.focus();
+ function fillExample(){
+  if(hasText){setProtect(true);return}
+  change(sample);recipient.current?.focus();
  }
- const locked=busy||saving;
- const disabled=!draft.recipient.trim();
+ function clear(){change({recipient:'',subject:'',body:''});setResult(undefined);recipient.current?.focus()}
+ const invalid=error==='invalid'||!!draft.recipient&&!valid;
  return <>
  <ToolFrame id="email-qr" className="mailer">
- <div data-tool-id="email-qr" data-tool="email-qr" data-capability="email-qr" data-operation="generate" data-error={error||undefined} data-shipsite-sample={isSample?"true":undefined} data-state={busy?'working':error?'error':result&&!stale?'success':'idle'}>
- <div className={'compose'+(result?' paired':'')}>
- <form noValidate onSubmit={e=>{e.preventDefault();void run(draft,isSample)}}>
- <Field label={t.recipient} htmlFor="recipient"><input ref={recipient} id="recipient" name="recipient" data-tool-input="recipient" type="email" required disabled={locked} placeholder={t.placeholder} value={draft.recipient} onChange={e=>edit('recipient',e.target.value)} aria-invalid={error==='invalid'}/></Field>
- {error==='invalid'&&<p data-tool-output="email-qr" role="alert">{t.invalid}</p>}
- <details ref={extra}><summary>{t.optional}</summary>
- <Field label={t.subject} htmlFor="subject"><input id="subject" name="subject" data-tool-input="subject" disabled={locked} value={draft.subject} onChange={e=>edit('subject',e.target.value)}/></Field>
- <Field label={t.body} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={locked} value={draft.body} onChange={e=>edit('body',e.target.value)}/></Field>
- </details>
- {error && error!=='invalid'&&<p role="alert" data-tool-output="email-qr">{t[error as 'capacity'|'load'|'failed']}</p>}
- <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" aria-disabled={disabled||locked} aria-busy={busy}>{busy?t.working:disabled?t.missing:t.start}</PrimaryAction>
+ <div data-tool-id="email-qr" data-tool="email-qr" data-capability="email-qr" data-operation="generate" data-shipsite-manual-tasks="true" data-error={error||undefined} data-shipsite-sample={isSample?"true":undefined} data-state={busy||saving?'working':error||saveError?'error':current?'success':'idle'}>
+ <div className={'compose'+(current?' paired':'')}>
+ <form noValidate onSubmit={e=>{e.preventDefault();void save()}}>
+ <Field label={t.recipient} htmlFor="recipient"><input ref={recipient} id="recipient" name="recipient" data-tool-input="recipient" type="email" required disabled={saving} placeholder={t.placeholder} value={draft.recipient} onChange={e=>change({...draft,recipient:e.target.value})} aria-invalid={invalid} aria-describedby={invalid?'address-help':undefined}/></Field>
+ {invalid&&<p id="address-help" role="alert">{t.invalid}</p>}
+ <Field label={`${t.subject} (${t.option})`} htmlFor="subject"><input id="subject" name="subject" data-tool-input="subject" disabled={saving} value={draft.subject} onChange={e=>change({...draft,subject:e.target.value})}/></Field>
+ <Field label={`${t.body} (${t.option})`} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={saving} value={draft.body} onChange={e=>change({...draft,body:e.target.value})}/></Field>
+ {error&&error!=='invalid'&&<p role="alert">{t[error as 'capacity'|'load'|'failed']}</p>}
+ <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:t.download}</PrimaryAction>
+ {saveError&&<p role="alert">{t.exportError}</p>}
+ <div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
+ {protect&&<p role="status">{t.protect}</p>}
  <p className="hint">{t.hint}</p>
  </form>
- {result&&<div className="proof" data-tool-output="email-qr" data-state="result" ref={output}>
- {stale&&<p role="status">{t.stale}</p>}
+ {result&&current&&<div className="proof" data-tool-output="email-qr" data-state="result">
  <Code canvas={result.canvas} label={t.expected}/>
- <button className="save" type="button" onClick={save} disabled={locked||stale} data-tool-download="png">{saving?t.downloading:t.download}</button>
- {saveError&&<p role="alert">{t.exportError}</p>}
- <h2>{t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
- {!stale&&<details><summary>{t.proof}</summary>
+  <h2>{t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
+ <details><summary>{t.proof}</summary>
  {[t.scanned,...fields.map(k=>`${t[k]} ${t.matched}`)].map((label,i)=><label key={label}><input type="checkbox" checked={checks[i]} disabled={i>0&&!checks[0]} onChange={()=>setChecks(checks.map((v,j)=>i===j?!v:i===0?false:v))}/>{label}</label>)}
- <p role="status">{checks.every(Boolean)?t.passed:t.pending}</p></details>}
- {delivered&&<ReviewInvitation delivery="own-delivered" label={t.review}><a href="/contact/">{t.review}</a></ReviewInvitation>}
+ <p role="status">{checks.every(Boolean)?t.passed:t.pending}</p></details>
+ {delivered&&<p role="status">{t.ready}</p>}
+ {delivered&&!result.sample&&<ReviewInvitation delivery="own-delivered" label={t.review}><a href="/contact/">{t.review}</a></ReviewInvitation>}
  </div>}
  </div>
  </div>
  </ToolFrame>
- {example&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{sample.subject}<br/>{sample.body}</p><button type="button" disabled={locked} onClick={toggleExample}>{backup?t.undo:t.try}</button></div></div>}
+ {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p></div></div>}
  </>
 }
