@@ -2,44 +2,12 @@
   "title": "Pricing: Free, Plus and Team Plans for Email QR Codes",
   "description": "Make email QR codes free, or pay for saved batches and team sign-off. Plus is $5 a month, Team is $12 a month, with a 7-day trial on Plus.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Free covers a single code from address to PNG. Plus is for one person who reprints labels, and Team is for repair businesses where several people sign off.",
+  "heroText": "Free covers a single code from address to PNG. Plus and Team are coming soon. Plus is for one person who reprints labels, and Team is for repair businesses where several people sign off.",
   "ctas": [
     {
-      "label": "Start 7-day free trial",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "plus",
-      "provider": "stripe"
-    },
-    {
-      "label": "Start Plus yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "plus-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose Team monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team",
-      "provider": "stripe"
-    },
-    {
-      "label": "Choose Team yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team-annual",
-      "provider": "stripe"
-    },
-    {
-      "label": "Make a free code",
-      "href": "/",
-      "primary": false
+      "label": "Make a free email QR code",
+      "href": "/#email-qr",
+      "primary": true
     }
   ],
   "sections": [
@@ -50,23 +18,23 @@
       "items": [
         {
           "title": "Free, $0",
-          "body": "For a one-off code. Recipient, subject and body, a preview and a watermark-free PNG. 5 uses a day; a free email sign-up keeps you going."
+          "body": "For a one-off code. Recipient, subject and body, a preview and a watermark-free PNG. No account required."
         },
         {
           "title": "Plus, $5 a month",
-          "body": "For one person who reprints labels. Your saved drafts are there next time, and you can do a whole batch from a pasted list. 7-day free trial for new customers."
+          "body": "Coming soon. For one person who reprints labels. Your saved drafts are there next time, and you can do a whole batch from a pasted list. 7-day free trial for new customers."
         },
         {
           "title": "Plus yearly, $4.17 a month",
-          "body": "Same as Plus, save 17%, billed $50 yearly."
+          "body": "Coming soon. Same as Plus, save 17%, billed $50 yearly."
         },
         {
           "title": "Team, $12 a month",
-          "body": "For a repair business with several shops. A colleague approves the print check before it goes to the printer, and saved batches are shared across shops."
+          "body": "Coming soon. For a repair business with several shops. A colleague approves the print check before it goes to the printer, and saved batches are shared across shops."
         },
         {
           "title": "Team yearly, $10 a month",
-          "body": "Same as Team, save 17%, billed $120 yearly."
+          "body": "Coming soon. Same as Team, save 17%, billed $120 yearly."
         }
       ]
     },
@@ -125,18 +93,18 @@
     },
     {
       "id": "trust",
-      "title": "Secure checkout",
-      "body": "Pay by card, Apple Pay, Google Pay or Link."
+      "title": "Paid plans: Coming soon",
+      "body": "Checkout is not available yet. You can make and download a single code for free."
     }
   ],
   "faq": [
     {
       "question": "When am I charged?",
-      "answer": "Plus starts with a 7-day free trial for new customers, and the checkout shows the charge date and renewal price before you pay. Other plans are charged at checkout and renew each month or year."
+      "answer": "When paid plans launch, Plus will start with a 7-day free trial for new customers, and the checkout shows the charge date and renewal price before you pay. Other plans are charged at checkout and renew each month or year."
     },
     {
       "question": "Can I cancel anytime?",
-      "answer": "Yes. Cancel from your account and the plan stays active to the end of the period you paid for, then stops renewing."
+      "answer": "Once subscriptions are available, cancel from your account and the plan stays active to the end of the period you paid for, then stops renewing."
     },
     {
       "question": "Can I get a refund?",

@@ -585,14 +585,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -734,7 +726,16 @@
     }
   ],
   "footerNote": "An independent email QR generator run by its owner.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
   "analyticsTags": {
     "ga4": "G-WXEMB3F1TF"
-  }
+  },
+  "googleSiteVerification": "w6RN8ib1Ski8g_D-6GO2QKtz50I6zq9fu0p58E85RkQ"
 }

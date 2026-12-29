@@ -11,6 +11,19 @@ export function mailto({recipient,subject,body}:Draft){
  if(body) params.push('body='+encode(body.replace(/\r\n?|\n/g,'\r\n')));
  return 'mailto:'+encode(local)+'@'+domain+(params.length?'?'+params.join('&'):'');
 }
+// Version 40-L holds 2953 byte-mode characters. Only offer an excerpt
+// after the encoder has rejected the full URI, including any mode savings.
+export function bodyExcerpt(draft:Draft):Draft|undefined {
+ const prefix=mailto({...draft,body:''});
+ let remaining=2953-prefix.length-6-encode('…').length;
+ let body='';
+ for(const char of draft.body){
+  remaining-=char==='\n'?6:encode(char).length;
+  if(remaining<0)break;
+  body+=char;
+ }
+ return body.trim()?{...draft,body:body+'…'}:undefined;
+}
 export async function buildCanvas(draft:Draft){
  const qr=await import('qrcode').catch(()=>{throw Error('load')});
  const uri=mailto(draft);

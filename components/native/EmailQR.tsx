@@ -2,12 +2,12 @@
 import {useState,useRef,useEffect} from 'react';
 import {ToolFrame,Field,PrimaryAction} from '@/components/Layout';
 import { ReviewInvitation } from '@/components/ToolResults';
-import {buildCanvas,validEmail,png,type Draft} from '@/lib/mail-qr';
+import {bodyExcerpt,buildCanvas,validEmail,png,type Draft} from '@/lib/mail-qr';
 import {track} from '@/lib/shipsite-events';
 import type {uiStringsFor} from '@/lib/ui-strings';
 
 type Words=ReturnType<typeof uiStringsFor>['qr'];
-type Result={canvas:HTMLCanvasElement;draft:Draft;sample:boolean};
+type Result={canvas:HTMLCanvasElement;source:Draft;draft:Draft;sample:boolean};
 const fields=['recipient','subject','body'] as const;
 function Code({canvas,label}:{canvas:HTMLCanvasElement;label:string}){
  const host=useRef<HTMLDivElement>(null);
@@ -32,7 +32,8 @@ export function EmailQR({t}:{t:Words}){
  const retry=useRef(false);
  const isSample=fields.every(k=>draft[k]===sample[k]);
  const valid=validEmail(draft.recipient);
- const current=result&&result.draft===draft;
+ const current=result&&result.source===draft;
+ const excerpt=current&&result.draft!==draft;
  const hasText=fields.some(k=>draft[k]);
  useEffect(()=>{
   if(initialized.current)return;
@@ -56,9 +57,16 @@ export function EmailQR({t}:{t:Words}){
   const id=++sequence.current;
   setBusy(true);setError('');
   try{
-   const canvas=await buildCanvas(input);
+   let encoded=input;
+   const canvas=await buildCanvas(input).catch(e=>{
+    if(!(e instanceof Error)||e.message!=='capacity')throw e;
+    const shorter=bodyExcerpt(input);
+    if(!shorter)throw e;
+    encoded=shorter;
+    return buildCanvas(encoded);
+   });
    if(sequence.current!==id)return;
-   const built={canvas,draft:input,sample:fields.every(k=>input[k]===sample[k])};
+   const built={canvas,source:input,draft:encoded,sample:fields.every(k=>input[k]===sample[k])};
    setResult(built);return built;
   }catch(e){if(sequence.current===id)setError(e instanceof Error && ['capacity','load'].includes(e.message)?e.message:'failed')}
   finally{if(sequence.current===id)setBusy(false)}
@@ -73,6 +81,7 @@ export function EmailQR({t}:{t:Words}){
   try{
    const code=current?result:await prepare(draft);
    if(!code)throw Error('encode');
+   if(code.draft!==draft&&!excerpt)return;
    generated=true;await png(code.canvas);setDelivered(true);
    if(!isSample)track('task_complete',tags);retry.current=false;
   }catch{
@@ -96,7 +105,8 @@ export function EmailQR({t}:{t:Words}){
  <Field label={`${t.subject} (${t.option})`} htmlFor="subject"><input id="subject" name="subject" data-tool-input="subject" disabled={saving} value={draft.subject} onChange={e=>change({...draft,subject:e.target.value})}/></Field>
  <Field label={`${t.body} (${t.option})`} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={saving} value={draft.body} onChange={e=>change({...draft,body:e.target.value})}/></Field>
  {error&&error!=='invalid'&&<p role="alert">{t[error as 'capacity'|'load'|'failed']}</p>}
- <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:t.download}</PrimaryAction>
+ {excerpt&&<p role="status">{t.excerpt}</p>}
+ <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
  {saveError&&<p role="alert">{t.exportError}</p>}
  <div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
  {protect&&<p role="status">{t.protect}</p>}

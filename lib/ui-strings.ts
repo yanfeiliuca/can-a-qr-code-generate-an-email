@@ -21,6 +21,7 @@ const primary = {
   qr: {
     option:'optional',clear:'Clear',protect:'Clear your fields first to use the repair example.',notice:'Use a public mailbox. Anyone can read the address in the code.',ready:'PNG ready. Check a print before making copies.',recipient:'Recipient email',subject:'Subject',body:'Body',optional:'Add a subject and message (optional)',placeholder:'name@example.com',
     missing:'Add a recipient email',start:'Generate QR code',working:'Generating QR code…',invalid:'Enter one complete email address.',
+    excerpt:'The full message won’t fit in one QR code. The preview includes only the beginning, ending in … . Shorten the body or download just this excerpt.',excerptDownload:'Download excerpt PNG',
     capacity:'This draft is too long for one QR code. Shorten the subject or message and try again.',load:'The QR encoder could not load. Check your connection and retry.',failed:'Could not create this code. Check the text and try again.',
     download:'Download PNG',downloading:'Preparing PNG…',exportError:'Could not save the image. Try Download PNG again.',review:'Send feedback',blank:'Blank',expected:'Expected draft',hint:'A scan opens a draft. The person scanning chooses whether to send it.',
     proof:'Check a printed proof',scanned:'I scanned the final-size print and opened a draft',matched:'matches',passed:'Printed proof confirmed',pending:'Print not yet verified',stale:'Earlier code. Generate again to include your edits.',
