@@ -10,6 +10,6 @@ export default function Home({content,route,config}:NativeRouteProps){
  <Section id="answer"><p>{inline(content.heroText)}</p><a href="/pricing/">{content.ctas?.[1]?.label}</a></Section>
  {content.sections?.map((s,i)=><Section key={s.id} id={s.id} title={s.title} band={i===1}><p>{inline(s.body)}</p></Section>)}
  <Section title={t.questions}><Faq items={content.faq||[]}/></Section>
- <Closing title={content.h1} action={<a className="ss-primary" href="#tool">{content.ctas?.[0]?.label}</a>}/>
+ <Closing title={content.h1} action={<a className="ss-primary" href="#email-qr">{content.ctas?.[0]?.label}</a>}/>
  </main><SiteFooter config={config}/></>
 }

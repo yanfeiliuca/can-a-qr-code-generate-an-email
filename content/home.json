@@ -5,8 +5,8 @@
   "heroText": "Yes. A QR code can hold a recipient address, a subject line and a message body, so a scan opens a ready-to-edit draft in the visitor's mail app. Make one free above, with no sign-in and no watermark on the PNG.",
   "ctas": [
     {
-      "label": "Make my email QR code",
-      "href": "#tool",
+      "label": "Add a recipient email",
+      "href": "#email-qr",
       "primary": true
     },
     {

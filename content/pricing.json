@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Monthly billing is shown first; the yearly view sits behind the billing toggle.",
+      "body": "Monthly billing is shown first; the yearly view sits behind the billing toggle. Save 17% on Plus or Team with yearly billing.",
       "items": [
         {
           "title": "Free, $0",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Plus yearly, $4.17 a month",
-          "body": "Coming soon. Same as Plus, save 17%, billed $50 yearly."
+          "body": "Coming soon. Same as Plus, billed $50 yearly."
         },
         {
           "title": "Team, $12 a month",
@@ -34,7 +34,7 @@
         },
         {
           "title": "Team yearly, $10 a month",
-          "body": "Coming soon. Same as Team, save 17%, billed $120 yearly."
+          "body": "Coming soon. Same as Team, billed $120 yearly."
         }
       ]
     },

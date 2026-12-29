@@ -11,7 +11,7 @@ type Result={canvas:HTMLCanvasElement;source:Draft;draft:Draft;sample:boolean};
 const fields=['recipient','subject','body'] as const;
 function Code({canvas,label}:{canvas:HTMLCanvasElement;label:string}){
  const host=useRef<HTMLDivElement>(null);
- useEffect(()=>{canvas.setAttribute('role','img');canvas.setAttribute('aria-label',label);host.current?.replaceChildren(canvas)},[canvas,label]);
+ useEffect(()=>{canvas.style.width='';canvas.style.height='';canvas.setAttribute('role','img');canvas.setAttribute('aria-label',label);host.current?.replaceChildren(canvas)},[canvas,label]);
  return <div ref={host} className="code"/>;
 }
 export function EmailQR({t}:{t:Words}){
@@ -89,9 +89,17 @@ export function EmailQR({t}:{t:Words}){
    if(!isSample)track('task_error',{...tags,reason:generated?'png':'encode'});retry.current=true;
   }finally{setSaving(false)}
  }
+ const revealSample=useRef(false);
+ const proof=useRef<HTMLDivElement>(null);
+ useEffect(()=>{
+  if(revealSample.current&&result&&current&&isSample&&proof.current){
+   proof.current.scrollIntoView({block:'nearest'});
+   revealSample.current=false;
+  }
+ },[result,current,isSample]);
  function fillExample(){
   if(hasText){setProtect(true);return}
-  change(sample);recipient.current?.focus();
+  revealSample.current=true;change(sample);
  }
  function clear(){change({recipient:'',subject:'',body:''});setResult(undefined);recipient.current?.focus()}
  const invalid=error==='invalid'||!!draft.recipient&&!valid;
@@ -108,11 +116,11 @@ export function EmailQR({t}:{t:Words}){
  {excerpt&&<p role="status">{t.excerpt}</p>}
  <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
  {saveError&&<p role="alert">{t.exportError}</p>}
- <div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
+ <div className="utilities"><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
  {protect&&<p role="status">{t.protect}</p>}
  <p className="hint">{t.hint}</p>
  </form>
- {result&&current&&<div className="proof" data-tool-output="email-qr" data-state="result">
+ {result&&current&&<div ref={proof} className="proof" data-tool-output="email-qr" data-state="result">
  <Code canvas={result.canvas} label={t.expected}/>
   <h2>{t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
  <details><summary>{t.proof}</summary>
@@ -124,6 +132,6 @@ export function EmailQR({t}:{t:Words}){
  </div>
  </div>
  </ToolFrame>
- {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p></div></div>}
+ {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p><div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button></div></div></div>}
  </>
 }
