@@ -1,8 +1,8 @@
 {
   "title": "Can a QR Code Generate an Email: Terms of Service",
-  "description": "The rules for using the free email QR code tool and the Plus and Team plans: what you may make, what the site does not guarantee, and how to reach us.",
+  "description": "The terms for using Can a QR Code Generate an Email: what the free tool does, what you are responsible for, and how paid plans work.",
   "h1": "Terms of service",
-  "heroText": "These terms cover the free email QR code tool and the paid Plus and Team plans. By using the site you agree to them.",
+  "heroText": "These terms cover your use of Can a QR Code Generate an Email, an independent site that turns a recipient address, an optional subject line and an optional message body into a static mailto QR code you can download as a PNG.",
   "ctas": [
     {
       "label": "Make an email QR code",
@@ -12,58 +12,66 @@
   ],
   "sections": [
     {
-      "id": "what-the-site-does",
-      "title": "What the site does",
-      "body": "The tool turns a recipient address, an optional subject line and an optional message body into a static mailto link QR code, and lets you download it as a PNG.",
+      "id": "what-the-service-does",
+      "title": "What the service does",
+      "body": "The tool runs in your browser and encodes what you type into a QR code image. Empty optional fields are left out of the code.",
       "items": [
         {
-          "title": "Nothing is sent",
-          "body": "Scanning the code opens an email draft in the scanner's own mail app. The site never sends the message, and the sender still presses send."
+          "title": "Static codes",
+          "body": "A code holds the mailto text you entered. Changing the recipient later means making and printing a new code."
         },
         {
-          "title": "Independent site",
-          "body": "The site is run independently by its owner and is not affiliated with any email provider, phone maker or QR standards body."
+          "title": "No sending",
+          "body": "The site never sends an email for you. Scanning opens a draft in the scanner's mail app, and the scanner chooses whether to send it."
         }
       ]
     },
     {
       "id": "your-responsibilities",
       "title": "Your responsibilities",
-      "body": "You decide what the code says and where it is used.",
+      "body": "You decide what goes into a code and where it is printed or shared.",
       "items": [
         {
-          "title": "Lawful content",
-          "body": "Do not make codes that impersonate another person or business, collect messages for fraud or harassment, or point people to an address you do not control."
+          "title": "Content",
+          "body": "Do not use the service for unlawful, deceptive or harassing messages, or to put another person's address on a code without their agreement."
         },
         {
-          "title": "Check before you print",
-          "body": "Scan the finished code with a phone and confirm the draft shows the right recipient, subject and body before you print labels or signs. A downloaded PNG is not a print proof."
+          "title": "Personal details",
+          "body": "A code can be read by anyone who scans it. Use a public inbox someone manages, and see our [privacy policy](/privacy/) for how the site handles data."
+        },
+        {
+          "title": "Checking before printing",
+          "body": "Make a print proof at actual size and scan it before you rely on it. We cannot guarantee that every printer, surface or scanner reads every code."
         }
       ]
     },
     {
-      "id": "plans-and-payment",
-      "title": "Plans and payment",
-      "body": "Plus costs $5 a month or $50 a year, with a 7-day free trial for new customers. Team costs $12 a month or $120 a year.",
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Plus costs $5 a month or $50 a year, and Team costs $15 a month or $150 a year. The Plus intro offer is $1 for your first month, for new customers only, then $5 a month.",
       "items": [
         {
-          "title": "Renewal",
-          "body": "Paid plans renew each period until cancelled. Cancelling stops the next charge; the details are on the [refunds page](/refund/) and the plan limits on the [pricing page](/pricing/)."
+          "title": "Limits",
+          "body": "Each plan's export, size, preset, seat and batch limits are listed on the [pricing page](/pricing/) and apply as shown there."
+        },
+        {
+          "title": "Refunds",
+          "body": "Refund terms are in the [refund policy](/refund/)."
         }
       ]
     },
     {
-      "id": "no-guarantees",
-      "title": "No guarantees",
-      "body": "The tool is provided as it is. Phones and mail apps differ in how they open a mailto link, so a code that works on one device can behave differently on another.",
+      "id": "independence-and-liability",
+      "title": "Independence and liability",
+      "body": "The site is independent and not affiliated with any email provider, scanner app or brand you may name in a code.",
       "items": [
         {
-          "title": "Liability",
-          "body": "To the extent the law allows, the site is not liable for lost messages, misprinted codes or business losses that follow from using a code."
+          "title": "As provided",
+          "body": "The service is provided as it is. We are not liable for messages sent from codes you create, or for printed codes that fail to scan."
         },
         {
           "title": "Changes",
-          "body": "These terms may be updated. Continued use after an update means you accept the new version. Questions go through the [contact form](/contact/)."
+          "body": "We may update these terms; continued use after a change means you accept it. Questions go through the [contact page](/contact/)."
         }
       ]
     }
@@ -71,7 +79,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Terms of service",
+    "name": "Can a QR Code Generate an Email: Terms of Service",
     "url": "https://site.example/terms/"
   }
 }

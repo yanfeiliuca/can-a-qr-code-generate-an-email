@@ -1,61 +1,59 @@
 {
   "title": "Can a QR Code Generate an Email: Contact",
-  "description": "Write to the site about a wrong result, a missing feature, a billing question or a privacy request, using the message form on this page.",
-  "h1": "Contact",
-  "heroText": "Use the message form on this page. Say which kind of message it is and what you did, so it can be acted on.",
+  "description": "Write to Can a QR Code Generate an Email through the contact form: wrong results, missing features, billing or privacy requests.",
+  "h1": "Contact us",
+  "heroText": "Use the message form on this page to reach the site's owner. Say what happened and what you expected, and you will get a reply by email.",
   "ctas": [
     {
-      "label": "Back to the email QR tool",
-      "href": "/",
-      "primary": false
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
     }
   ],
   "sections": [
     {
-      "id": "wrong-result",
-      "title": "A result looks wrong",
-      "body": "Tell us what you typed in the recipient, subject line and message body, and what the email draft showed when you scanned it.",
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "One message per topic helps us act on it.",
       "items": [
         {
-          "title": "Include",
-          "body": "Your phone and mail app, and what you expected. For the repair request example, say which of the three parts opened differently."
+          "title": "A result that looks wrong",
+          "body": "Give the recipient address, subject line and message body you typed (use a placeholder if private), and what the scanned code should have opened. Mention a blank body if you left it empty."
         },
         {
-          "title": "Print proof",
-          "body": "If a printed code fails, say the print size. A PNG download on screen is not the same test as a print proof, and a screen scan can pass where paper fails."
+          "title": "A missing feature",
+          "body": "Describe the job you were trying to do and where the tool stopped."
+        },
+        {
+          "title": "Plans and billing",
+          "body": "Name the plan, the billing period and the charge date. See the [refund policy](/refund/) first for cancelling."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say what you want removed or explained. The [privacy policy](/privacy/) lists what the site handles."
         }
       ]
     },
     {
-      "id": "features-and-billing",
-      "title": "Features and billing",
-      "body": "Missing features, plan questions and charges each get a reply.",
-      "items": [
-        {
-          "title": "Missing feature",
-          "body": "Describe the job you were trying to do, not only the control you wanted."
-        },
-        {
-          "title": "Billing",
-          "body": "Name the plan and the charge date. Cancelling and refunds are explained on the [refunds page](/refund/)."
-        }
-      ]
-    },
-    {
-      "id": "privacy-requests",
-      "title": "Privacy requests",
-      "body": "For a question about your data or a deletion request, say so in the first line and the email you signed up with. The [privacy policy](/privacy/) says what is held."
-    },
-    {
-      "id": "cannot-help",
+      "id": "what-we-cannot-help-with",
       "title": "What we cannot help with",
-      "body": "We cannot read or change a code you printed, and we cannot recover messages sent from a mail app, since the site never sends email."
+      "body": "We cannot see or change anything you printed, or what happens after a scan.",
+      "items": [
+        {
+          "title": "Printed codes",
+          "body": "We cannot reprint or fix a code already on paper. Make a new one and check a print proof."
+        },
+        {
+          "title": "Other people's inboxes",
+          "body": "We cannot read, recover or reply to messages sent from a scanned code or to an address you entered."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact",
+    "name": "Can a QR Code Generate an Email: Contact",
     "url": "https://site.example/contact/"
   }
 }

@@ -1,9 +1,11 @@
 {
   "available": [
-    "/images/entities/codes-per-month.svg",
-    "/images/entities/saved-batches.svg",
+    "/images/entities/png-downloads-per-day.svg",
+    "/images/entities/png-downloads-per-month.svg",
+    "/images/entities/largest-png.svg",
+    "/images/entities/saved-presets.svg",
     "/images/entities/seats.svg",
-    "/images/entities/colleague-approval.svg"
+    "/images/entities/batch-rows-per-run.svg"
   ],
   "missing": []
 }

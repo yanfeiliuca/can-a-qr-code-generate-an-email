@@ -1,12 +1,12 @@
 {
   "title": "Privacy Policy | Can a QR Code Generate an Email",
-  "description": "What Can a QR Code Generate an Email handles, how long it is kept, who processes it and how to ask for deletion.",
+  "description": "What Can a QR Code Generate an Email handles: what you type into the tool, your sign-in email, and checkout records. Retention, providers and how to reach us.",
   "h1": "Privacy policy",
-  "heroText": "Can a QR Code Generate an Email is an independent site run by its owner. It handles only what you give the tool, your sign-in email and checkout records.",
+  "heroText": "This site makes email QR codes in your browser. It handles only what the tool needs, your sign-in email if you create an account, and checkout records if you buy a plan.",
   "ctas": [
     {
-      "label": "Make an email QR code",
-      "href": "/",
+      "label": "Write to us about your data",
+      "href": "/contact/",
       "primary": true
     }
   ],
@@ -18,42 +18,32 @@
       "items": [
         {
           "title": "What you type into the tool",
-          "body": "The recipient, subject and body are processed in your own browser to draw the code. They are used only for that request and are not kept unless you save them."
+          "body": "The recipient, subject and body are used to build your QR code in your own browser. They are kept only for that request, unless you save them yourself."
         },
         {
-          "title": "Account email",
-          "body": "If you sign up or sign in, your email is used for sign-in, purchases and the receipts and notices that go with them. It is kept while the account is open and deleted on request."
+          "title": "Your sign-in email",
+          "body": "If you sign up, we keep your email to sign you in and to send receipts and notices about purchases. It stays while your account is open."
         },
         {
           "title": "Payment details",
-          "body": "Checkout is hosted by a payment provider. Card details go to them and are never held by this site."
+          "body": "Entered at a hosted checkout and held by the payment provider. This site never sees or stores them."
         }
       ]
     },
     {
-      "id": "processors",
+      "id": "providers",
       "title": "Who processes it",
-      "body": "The sign-in provider handles account emails and the hosted payment provider handles payments. Your browser handles what you type into the tool."
+      "body": "Your browser handles the tool. A sign-in provider handles account email, and a hosted payment provider handles payments."
     },
     {
-      "id": "cookies-rights",
-      "title": "Cookies and your rights",
-      "body": "The site uses only the cookies sign-in and checkout need, with no advertising or tracking cookies; see the [cookie policy](/cookies/).",
-      "items": [
-        {
-          "title": "Access and deletion",
-          "body": "You can ask what we hold, correct it or have it deleted. Write through the form on the [contact page](/contact/) and say which request you are making."
-        },
-        {
-          "title": "Independence",
-          "body": "This site is independent and not affiliated with any brand it names."
-        }
-      ]
+      "id": "cookies-retention",
+      "title": "Cookies and retention",
+      "body": "We use only the cookies sign-in and checkout need, and no advertising or tracking cookies; see the [cookie policy](/cookies/). Account data is deleted on request, and clearing this site's cookies in your browser withdraws them."
     },
     {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "your-rights",
+      "title": "Your rights and contact",
+      "body": "You can ask what we hold about you, ask for corrections, or ask us to delete your account. Use the [contact form](/contact/) and say which request you are making. Use of the site is also covered by the [terms of service](/terms/)."
     }
   ],
   "schema": {

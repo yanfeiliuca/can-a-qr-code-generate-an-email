@@ -1,11 +1,11 @@
 {
   "name": "Can a QR Code Generate an Email",
   "short_name": "Can a QR Code Generate a",
-  "description": "Build an email QR code that opens a draft, check what it makes public, and confirm it does not send.",
+  "description": "Create a static email QR code with a recipient, optional subject and message, then download a PNG to check before printing.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f6f7f9",
-  "theme_color": "#f6f7f9",
+  "background_color": "#fff7fa",
+  "theme_color": "#fff7fa",
   "icons": [
     {
       "src": "/favicon.svg",

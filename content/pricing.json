@@ -1,49 +1,81 @@
 {
   "title": "Pricing: Free, Plus and Team Plans for Email QR Codes",
-  "description": "Make email QR codes free, or pay for saved batches and team sign-off. Plus is $5 a month, Team is $12 a month, with a 7-day trial on Plus.",
+  "description": "The email QR code and PNG download stay free. Plus and Team add more downloads, bigger files, saved presets, seats and batches. See monthly and yearly prices.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Free covers a single code from address to PNG. Plus and Team are coming soon. Plus is for one person who reprints labels, and Team is for repair businesses where several people sign off.",
+  "heroText": "Making a static email QR code is free. Plus is for people who reprint labels every month, and Team is for groups that share the work.",
   "ctas": [
     {
-      "label": "Make a free email QR code",
-      "href": "/#email-qr",
-      "primary": true
+      "label": "Start Plus for $1",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Team monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Team yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Make a free QR code",
+      "href": "/",
+      "primary": false
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Plans",
-      "body": "Monthly billing is shown first; the yearly view sits behind the billing toggle. Save 17% on Plus or Team with yearly billing.",
+      "title": "Choose a plan",
+      "body": "Monthly billing is shown first; Yearly shows the monthly equivalent and the saving.",
       "items": [
         {
-          "title": "Free, $0",
-          "body": "For a one-off code. Recipient, subject and body, a preview and a watermark-free PNG. No account required."
+          "title": "Free",
+          "body": "$0. A real static email QR code and PNG, no watermark and no expiry. For one label or a first try."
         },
         {
-          "title": "Plus, $5 a month",
-          "body": "Coming soon. For one person who reprints labels. Your saved drafts are there next time, and you can do a whole batch from a pasted list. 7-day free trial for new customers."
+          "title": "Plus (monthly) · Recommended",
+          "body": "$1 for your first month, new customers only, then $5 a month. Regular price $5 struck through. Keep printing without hitting the daily stop, with sharper files for large labels and saved presets."
         },
         {
-          "title": "Plus yearly, $4.17 a month",
-          "body": "Coming soon. Same as Plus, billed $50 yearly."
+          "title": "Plus (yearly)",
+          "body": "$4.17 a month, save 17%, billed $50 yearly. Same plan as monthly Plus, for those who reprint all year."
         },
         {
-          "title": "Team, $12 a month",
-          "body": "Coming soon. For a repair business with several shops. A colleague approves the print check before it goes to the printer, and saved batches are shared across shops."
+          "title": "Team (monthly)",
+          "body": "$15 a month. Everyone on your property or facilities team makes the same labels, and a whole sheet comes out in one go."
         },
         {
-          "title": "Team yearly, $10 a month",
-          "body": "Coming soon. Same as Team, billed $120 yearly."
+          "title": "Team (yearly)",
+          "body": "$12.50 a month, save 17%, billed $150 yearly. Same plan as monthly Team, for groups that print all year."
         }
       ]
     },
     {
       "id": "compare",
-      "title": "What separates the plans",
-      "body": "Limits per plan.",
+      "title": "What each plan includes",
+      "body": "Yearly plans carry the same limits as their monthly twins.",
       "table": {
-        "caption": "Plan limits",
+        "caption": "Limits by plan",
         "columns": [
           "Feature",
           "Free",
@@ -53,66 +85,77 @@
         "rows": [
           {
             "cells": [
-              "Codes per month",
-              "150",
-              "300",
-              "1500"
-            ],
-            "status": "working"
+              "PNG downloads per day",
+              "5 without sign-in, 20 as a free member",
+              "60",
+              "Monthly limit only"
+            ]
           },
           {
             "cells": [
-              "Saved batches",
-              "None",
-              "20",
-              "100"
-            ],
-            "status": "working"
+              "PNG downloads per month",
+              "Daily limit only",
+              "1,500",
+              "6,000"
+            ]
+          },
+          {
+            "cells": [
+              "Largest PNG",
+              "Standard size",
+              "2048 px",
+              "4096 px"
+            ]
+          },
+          {
+            "cells": [
+              "Saved presets",
+              "Not included",
+              "25",
+              "One shared set"
+            ]
           },
           {
             "cells": [
               "Seats",
-              "1",
-              "1",
+              "Just you",
+              "1 user",
               "5"
-            ],
-            "status": "working"
+            ]
           },
           {
             "cells": [
-              "Colleague approval",
-              "No",
-              "No",
-              "Yes"
-            ],
-            "status": "working"
+              "Batch rows per run",
+              "Not included",
+              "Not included",
+              "100"
+            ]
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
       "id": "trust",
-      "title": "Paid plans: Coming soon",
-      "body": "Checkout is not available yet. You can make and download a single code for free."
+      "title": "Secure checkout",
+      "body": "Payment is handled by a hosted checkout: card, Apple Pay, Google Pay or Link."
     }
   ],
   "faq": [
     {
-      "question": "When am I charged?",
-      "answer": "When paid plans launch, Plus will start with a 7-day free trial for new customers, and the checkout shows the charge date and renewal price before you pay. Other plans are charged at checkout and renew each month or year."
+      "question": "Can I cancel whenever I like?",
+      "answer": "Yes. Cancel from your account and the plan stops renewing; it stays active to the end of the period you already paid for."
     },
     {
-      "question": "Can I cancel anytime?",
-      "answer": "Once subscriptions are available, cancel from your account and the plan stays active to the end of the period you paid for, then stops renewing."
+      "question": "What happens after the first month of Plus?",
+      "answer": "The plan renews at the regular monthly price unless you cancel before the renewal date. The $1 first month applies once, to new customers only."
     },
     {
-      "question": "Can I get a refund?",
-      "answer": "Refund eligibility and timing are in the [refund policy](/refund/). Write through the [contact page](/contact/) with your order details."
+      "question": "How do refunds work?",
+      "answer": "The full terms, including who is eligible and how long a request takes, are on the [refund policy](/refund/) page. Questions about a charge can go through the [contact form](/contact/)."
     },
     {
-      "question": "Do I need a plan to download a PNG?",
-      "answer": "No. A single code and its PNG stay free; paid plans are for repeat, batch and team work."
+      "question": "Is tax added at checkout?",
+      "answer": "The hosted checkout shows any tax that applies before you pay, so the final amount is visible before you confirm."
     }
   ],
   "schema": {
@@ -122,11 +165,17 @@
         "@type": "SoftwareApplication",
         "name": "Can a QR Code Generate an Email",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Web browser",
+        "operatingSystem": "Any modern web browser",
         "offers": [
           {
             "@type": "Offer",
-            "name": "Plus",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus monthly",
             "price": "5",
             "priceCurrency": "USD"
           },
@@ -138,14 +187,14 @@
           },
           {
             "@type": "Offer",
-            "name": "Team",
-            "price": "12",
+            "name": "Team monthly",
+            "price": "15",
             "priceCurrency": "USD"
           },
           {
             "@type": "Offer",
             "name": "Team yearly",
-            "price": "120",
+            "price": "150",
             "priceCurrency": "USD"
           }
         ]

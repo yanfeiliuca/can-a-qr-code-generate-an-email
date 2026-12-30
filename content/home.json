@@ -1,16 +1,16 @@
 {
   "title": "Can a QR Code Generate an Email? Make One Free",
-  "description": "Yes: a QR code can open a ready-to-send email. Enter a recipient, subject and body, preview the code and download a free PNG. Nothing is sent on scan.",
-  "h1": "Can a QR code generate an email?",
-  "heroText": "Yes. A QR code can hold a recipient address, a subject line and a message body, so a scan opens a ready-to-edit draft in the visitor's mail app. Make one free above, with no sign-in and no watermark on the PNG.",
+  "description": "Yes: a QR code can open a ready-written email draft. Enter a recipient, subject and message, then download your static QR code as a PNG. Free, in your browser.",
+  "h1": "Can a QR Code Generate an Email? Make One Free",
+  "heroText": "Can a QR code generate an email? Yes, as a draft: scanning it opens the phone's mail app with the recipient, subject line and message already filled in, and the person decides whether to send. This free tool builds that static QR code in your browser and hands you a PNG to download.",
   "ctas": [
     {
-      "label": "Add a recipient email",
-      "href": "#email-qr",
+      "label": "Make my email QR code",
+      "href": "/",
       "primary": true
     },
     {
-      "label": "See the paid plans",
+      "label": "See paid plans",
       "href": "/pricing/",
       "primary": false
     }
@@ -18,115 +18,151 @@
   "sections": [
     {
       "id": "tool",
-      "title": "Make your email QR code",
-      "body": "Type a recipient, add a subject and a short message if you want one, then check the preview and download the PNG. The repair example fills in repairs@example.org, the subject Repair request and an empty body, and you can edit all three. That address is a placeholder for practice: before you print, [swap in a public mailbox you manage](https://www.iana.org/help/example-domains)."
+      "title": "Your email QR code",
+      "body": "Type the address people should write to, add a subject line or message body if you want them, and download the PNG when the preview looks right."
     },
     {
-      "id": "static-email-qr",
-      "title": "What a static code publishes",
-      "body": "This tool makes a static QR code: the recipient address, subject and message body are written into the pattern as a [mailto link](https://www.rfc-editor.org/rfc/rfc6068.html), and the code cannot be edited after it is printed. Anyone who scans it can read every word you typed.",
-      "items": [
-        {
-          "title": "Public by design",
-          "body": "The code carries no account and no tracking. It holds exactly the text you entered, which is why a personal inbox does not belong on a printed label."
-        },
-        {
-          "title": "Keep the body short",
-          "body": "Every extra character makes the pattern denser and harder for a phone camera to read at small sizes. A subject line often does the job; leave the body empty if you can."
-        },
-        {
-          "title": "Fixed once printed",
-          "body": "If the address changes, the printed code still points at the old one. Make a new code and reprint, and check it before the whole run goes out."
-        }
-      ]
-    },
-    {
-      "id": "scan-and-open",
-      "title": "What happens on scan",
-      "body": "A phone camera reads the code and offers to open the mail app with the draft filled in. The person scanning still has to press send, so nothing leaves their phone until they do.",
+      "id": "how-it-works",
+      "title": "What happens on a scan",
+      "body": "The code stores a mailto link, a standard way to write an email address with optional fields, defined in [RFC 6068](https://www.rfc-editor.org/rfc/rfc6068.html#section-3).",
       "steps": [
         {
-          "title": "Scan the preview on screen",
-          "body": "Point an iPhone and an Android phone at the preview. Each should open a draft with the recipient, subject and body you expect."
+          "title": "The phone reads the link",
+          "body": "The camera decodes the printed pattern into text that starts with mailto: followed by the address and any subject or body."
         },
         {
-          "title": "Scan the printed size",
-          "body": "Print one at the real size and scan it again. A code that works on screen can fail once shrunk onto a label."
+          "title": "The mail app opens a draft",
+          "body": "The phone hands that text to its default mail app, which opens a new email draft with the fields filled in."
         },
         {
-          "title": "Check the sent folder",
-          "body": "Send the draft to yourself, then look in your sent folder. Confirm the address and wording match what you meant to publish."
+          "title": "The person presses send",
+          "body": "Nothing leaves the phone until they do. Until then it is only a draft, and they can edit or close it."
+        },
+        {
+          "title": "You receive the message",
+          "body": "You get whatever was sent, plus the sender's own address. The code itself never knew who scanned it."
         }
       ]
     },
     {
-      "id": "how-to-make",
-      "title": "How to make one",
-      "body": "Four steps take you from an address to a file you can print.",
-      "steps": [
-        {
-          "title": "Enter the recipient address",
-          "body": "Type the one mailbox that should receive replies."
-        },
-        {
-          "title": "Add a subject and body",
-          "body": "Both are optional and plain text only. A subject such as Repair request tells the reader what the message is about."
-        },
-        {
-          "title": "Check the preview",
-          "body": "The code redraws as you type, so you can see when extra text makes it crowded."
-        },
-        {
-          "title": "Download the PNG",
-          "body": "The PNG download has no watermark; place the image on your label, flyer or card."
-        }
-      ]
-    },
-    {
-      "id": "ways-to-use",
-      "title": "Where an email code helps",
-      "body": "It works where typing an address on a phone is a nuisance.",
+      "id": "draft-fields",
+      "title": "What goes in the draft",
+      "body": "Three fields travel inside the code, and [QuickChart's email QR guide](https://quickchart.io/documentation/qr-codes/email-qr-codes/) describes the same three.",
       "items": [
         {
-          "title": "Repair and service labels",
-          "body": "Put a code on a device tag so a customer can write to the shop with the subject already filled in."
+          "title": "Recipient address",
+          "body": "The one required field. It is the inbox that receives replies, so it should be one a person actually reads."
         },
         {
-          "title": "Business cards and flyers",
-          "body": "Readers reach you in one scan instead of copying a printed address."
+          "title": "Subject line",
+          "body": "Optional. A short fixed subject such as a request type lets you sort incoming mail without opening each one."
         },
         {
-          "title": "Event and shop signs",
-          "body": "Visitors can ask a question or request a callback from a poster."
+          "title": "Message body",
+          "body": "Optional. Pre-written starter text saves the sender typing, but every extra word makes the printed pattern denser."
+        },
+        {
+          "title": "Fields left empty",
+          "body": "A blank subject or body is simply left out of the link, so the draft opens with nothing awkward in those places."
         }
       ]
     },
     {
-      "id": "make-it-now",
-      "title": "Make yours now",
-      "body": "Scroll up and enter your address to get the PNG."
+      "id": "use-cases",
+      "title": "Where these codes earn their place",
+      "body": "A static email code suits any printed surface where writing to one inbox should take a single scan.",
+      "items": [
+        {
+          "title": "Repair requests",
+          "body": "A sticker on a boiler, tap or lift that opens a draft addressed to the maintenance inbox, with the subject already naming the request."
+        },
+        {
+          "title": "Shop and counter cards",
+          "body": "A table tent or receipt note that lets customers write to the shop without typing an address from a poster."
+        },
+        {
+          "title": "Posters and flyers",
+          "body": "A reply route for notices, lost-and-found boards or volunteer calls where people only walk past once."
+        },
+        {
+          "title": "Business cards",
+          "body": "A back-of-card code that opens a draft to you with a subject such as the event where you met."
+        }
+      ]
+    },
+    {
+      "id": "printing-link",
+      "title": "Before you print",
+      "body": "A code that looks right on screen can still fail on paper, so check a proof before the full run.",
+      "steps": [
+        {
+          "title": "Print a proof at actual size",
+          "body": "Use the dimensions you plan to use on the label, not a zoomed preview. Leave a plain margin around the pattern."
+        },
+        {
+          "title": "Scan it with a phone",
+          "body": "Check that the mail app opens an email draft with the right recipient address, subject and body. Close the draft without sending."
+        },
+        {
+          "title": "Check what is public",
+          "body": "Anyone can read a static code's contents, so use a shared inbox that people manage, not a personal address."
+        },
+        {
+          "title": "Replace faulty labels",
+          "body": "If a printed code is wrong, reprint it. A printed pattern cannot be edited afterwards."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this tool does not do",
+      "body": "It makes static codes only, and everything is built in your browser, so the address and text you type are not uploaded to make the image.",
+      "items": [
+        {
+          "title": "No editing after printing",
+          "body": "The pattern is the content. Changing the address or subject means making and printing a new code."
+        },
+        {
+          "title": "Free downloads per day",
+          "body": "Five PNG downloads a day without signing in, and twenty after a free email sign-up. [Paid plans](/pricing/) raise the count and the file size."
+        },
+        {
+          "title": "PNG only, no styling",
+          "body": "You get a PNG of the code. There is no logo upload, colour styling or scan statistics."
+        },
+        {
+          "title": "No sending",
+          "body": "The tool never sends mail and cannot confirm that a scan reached an inbox."
+        }
+      ]
+    },
+    {
+      "id": "faq-contact",
+      "title": "Something not working?",
+      "body": "If a result looks wrong, write through the [contact form](/contact/) with the address, subject and body you entered and the draft you expected."
+    },
+    {
+      "id": "closing",
+      "title": "Ready when you are",
+      "body": "Your recipient, subject and message are a minute away from a printable code."
     }
   ],
   "faq": [
     {
-      "question": "Is my text uploaded?",
-      "answer": "No. The code is built in your browser from what you type, so the address, subject and body stay on your device. Read the [privacy policy](/privacy/) for the few records the site does keep, such as a sign-in email."
+      "question": "Does the code know who scanned it?",
+      "answer": "No. The pattern holds only the recipient, subject and body you entered. The sender's address appears on the message only when that person sends it from their own mail account."
     },
     {
-      "question": "How many codes can I make for free?",
-      "answer": "You can make 5 codes a day without signing in, and the PNG has no watermark. After that, a free membership confirmed by email lets you continue. If you reprint often, the [paid plans](/pricing/) add saved batches."
+      "question": "Will every phone open the draft?",
+      "answer": "Most modern phones read QR codes with the camera and pass a mailto link to the default mail app. If no mail app is set up, the draft may not open, so test with the phones your audience uses."
     },
     {
-      "question": "Will it scan on every phone?",
-      "answer": "Current iPhone and Android cameras read standard QR codes and open the mail app. Results still vary with print size, contrast and how much text you add, so scan a printed sample on both before a full run."
+      "question": "How long can the message body be?",
+      "answer": "Short is safer. Longer text makes a denser pattern that needs a larger print and a steadier scan, so keep the starter message to a sentence or two."
     },
     {
-      "question": "Can I make the body a long message?",
-      "answer": "You can, but long text makes a crowded code that is harder to scan. Use a short subject and a one-line body, or none."
-    },
-    {
-      "question": "Something looks wrong. Who do I tell?",
-      "answer": "Write through the form on the [contact page](/contact/) with the address, subject and body you entered and what you expected to see."
+      "question": "What does the site keep about me?",
+      "answer": "The text you type for a code stays in your browser. The site keeps a sign-in email and checkout records if you create an account or buy a plan; the [privacy policy](/privacy/) lists them."
     }
   ],
   "schema": {
@@ -136,8 +172,8 @@
         "@type": "SoftwareApplication",
         "name": "Can a QR Code Generate an Email",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Web browser",
-        "description": "Make a static email QR code from a recipient, subject and body, and download it as a PNG.",
+        "operatingSystem": "Any modern web browser",
+        "description": "Free tool that turns a recipient, optional subject and optional body into a static mailto QR code you download as a PNG.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -149,18 +185,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is my text uploaded?",
+            "name": "Does the code know who scanned it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The code is built in your browser from what you type."
+              "text": "No. The pattern holds only the recipient, subject and body you entered. The sender's address appears on the message only when that person sends it from their own mail account."
             }
           },
           {
             "@type": "Question",
-            "name": "How many codes can I make for free?",
+            "name": "Will every phone open the draft?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "5 a day without signing in, then a free email-confirmed membership."
+              "text": "Most modern phones read QR codes with the camera and pass a mailto link to the default mail app. If no mail app is set up, the draft may not open, so test with the phones your audience uses."
             }
           }
         ]

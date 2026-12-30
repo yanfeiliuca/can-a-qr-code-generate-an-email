@@ -1,25 +1,62 @@
 {
   "title": "Refund Policy — Can a QR Code Generate an Email",
-  "description": "Refund Policy for Can a QR Code Generate an Email: data practices, commitments, and how to reach the operator.",
-  "h1": "Refund Policy",
-  "heroText": "This page states the refund policy for Can a QR Code Generate an Email. Practices change only after this page is updated.",
-  "ctas": [],
+  "description": "How refunds and cancellations work for Plus and Team plans on Can a QR Code Generate an Email, and how to ask for one.",
+  "h1": "Refund policy",
+  "heroText": "The email QR tool is free to use within its limits, so you can try it before paying. This page explains how to cancel a Plus or Team plan and how to ask for a refund.",
+  "ctas": [
+    {
+      "label": "Ask about a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "refund",
-      "title": "Refund",
-      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancel before your renewal date to avoid the next charge, monthly or yearly.",
+      "items": [
+        {
+          "title": "Intro month",
+          "body": "The Plus intro offer is $1 for your first month, new customers only, then $5 a month. Cancel before the first month ends to avoid the $5 charge."
+        },
+        {
+          "title": "Prices",
+          "body": "Current prices and limits for every plan are on the [pricing page](/pricing/)."
+        }
+      ]
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "asking-for-a-refund",
+      "title": "Asking for a refund",
+      "body": "Write to us through the [contact page](/contact/) and we review each request on its facts.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The plan, the billing period, the date of the charge and what went wrong, for example a PNG download that would not complete."
+        },
+        {
+          "title": "Charged in error",
+          "body": "A duplicate or mistaken charge is refunded once we confirm it."
+        }
+      ]
+    },
+    {
+      "id": "not-covered",
+      "title": "What this does not cover",
+      "body": "Printed codes that do not scan are not a billing fault.",
+      "items": [
+        {
+          "title": "Print results",
+          "body": "Print a proof at actual size and scan it first. Paper, ink and scanner apps vary, and we cannot refund a print run."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Refund Policy",
-    "dateModified": "2026-12-29"
+    "url": "https://site.example/refund/"
   }
 }
