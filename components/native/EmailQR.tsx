@@ -81,7 +81,7 @@ export function EmailQR({t}:{t:Words}){
   try{
    const code=current?result:await prepare(draft);
    if(!code)throw Error('encode');
-   if(code.draft!==draft&&!excerpt)return;
+   if(code.draft!==draft&&!excerpt){if(!isSample)track('task_error',{...tags,reason:'capacity'});return}
    generated=true;await png(code.canvas);setDelivered(true);
    if(!isSample)track('task_complete',tags);retry.current=false;
   }catch{
@@ -92,11 +92,11 @@ export function EmailQR({t}:{t:Words}){
  const revealSample=useRef(false);
  const proof=useRef<HTMLDivElement>(null);
  useEffect(()=>{
-  if(revealSample.current&&result&&current&&isSample&&proof.current){
-   proof.current.scrollIntoView({block:'nearest'});
+  if((revealSample.current||delivered)&&result&&current&&proof.current){
+   proof.current.querySelector('canvas')?.scrollIntoView({block:'nearest'});
    revealSample.current=false;
   }
- },[result,current,isSample]);
+ },[result,current,isSample,delivered]);
  function fillExample(){
   if(hasText){setProtect(true);return}
   revealSample.current=true;change(sample);
@@ -132,6 +132,6 @@ export function EmailQR({t}:{t:Words}){
  </div>
  </div>
  </ToolFrame>
- {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p><div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button></div></div></div>}
+ {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {sample.body||t.blank}</p><p>{t.notice}</p><div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button></div></div></div>}
  </>
 }
