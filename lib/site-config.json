@@ -186,6 +186,19 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/new-page/",
+      "contentKey": "new-page",
+      "title": "Email QR Code Not Opening Mail? Test the Link and Draft",
+      "description": "Compare two repair inquiry codes to find out why a scan shows text, opens Contacts or drops a subject or message. Decide what to change before printing.",
+      "index": true,
+      "canonical": "/new-page/",
+      "navLabel": "Troubleshooting",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Can a QR Code Generate an Email: Contact",
@@ -698,6 +711,10 @@
           "href": "/pricing/"
         },
         {
+          "label": "Troubleshooting",
+          "href": "/new-page/"
+        },
+        {
           "label": "Contact",
           "href": "/contact/"
         }
@@ -727,6 +744,7 @@
   ],
   "footerNote": "An independent email QR generator run by its owner.",
   "contactEmail": "hello@qr2email.app",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -735,9 +753,12 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-WXEMB3F1TF"
+    "ga4": "G-WXEMB3F1TF",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "qr2email.app"
+    }
   },
   "googleSiteVerification": "w6RN8ib1Ski8g_D-6GO2QKtz50I6zq9fu0p58E85RkQ"
 }

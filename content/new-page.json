@@ -1,0 +1,65 @@
+{
+  "title": "Email QR Code Not Opening Mail? Test the Link and Draft",
+  "description": "Compare two repair inquiry codes to find out why a scan shows text, opens Contacts or drops a subject or message. Decide what to change before printing.",
+  "h1": "What should I do if the QR code does not open an email app?",
+  "heroText": "Check what the camera read before replacing the code. A wrong link calls for a new image. A correct link that opens the wrong app calls for a different test.",
+  "sections": [
+    {
+      "id": "camera",
+      "title": "Did the camera recognize the code?",
+      "body": "Point the camera at the original code and pause before tapping. Look for a banner, a highlighted square with an action, or a line of text. If you see an address or a suggestion to add a contact, the reader has already recovered something. Go straight to [checking the decoded link](#compare).\n\nIf nothing appears, get the entire square and its clear border in view. Hold the phone parallel to the label. Move back a little if the camera keeps hunting for focus. On a glossy repair tag, shift the light so the reflection falls outside the code. Keep the target still while the camera refocuses.",
+      "items": [
+        {"title":"Try a known working code in the same light","body":"If the camera ignores that one too, check whether QR recognition is enabled or try a dedicated reader. If only the repair tag fails, show the original image on another screen. Use the full file rather than a thumbnail in a message. Cover any nearby codes so you know which one triggered the prompt."},
+        {"title":"Separate a bad print from a bad file","body":"A successful screen scan and an unreadable label point first to reproduction. Compare the edges of the little squares, the white margin and any folds across the print. Try a larger, flat copy from the same file before changing the email fields. If the original file also fails, keep it for comparison with the short control below."}
+      ]
+    },
+    {
+      "id":"pair",
+      "title":"Make an address-only control and a repair request",
+      "body":"Imagine a customer scanning a tag to ask about a broken lamp. You want to know whether the phone can start an email at all, then whether it carries the words Repair request into the subject. Use the [email QR generator](/#email-qr) to make two static images for the same repair desk.\n\nStart with the editable Repair example on a clear form. The example uses repairs@example.org for practice. To investigate a specific mailbox, substitute its public address in both images. Anyone with the image can read the contents, so leave customer names and job details out.",
+      "items":[
+        {"title":"A · Address only","body":"Delete Repair request from Subject. Leave Body empty, without even a space. Look at Expected draft beside the preview: only Recipient email should have a value. Choose Download PNG and name the file A-address.png. This is your control for opening a message without any extra instructions."},
+        {"title":"B · Add the subject","body":"Stay on the same form. Type Repair request into Subject and wait for the updated preview. Make sure the recipient has not changed and Body is still blank. Save this PNG download as B-repair.png. Keep the two files separate even if the browser suggests the same name."},
+        {"title":"Keep the reading conditions alike","body":"Show A and then B at the same size, on the same display, to the same phone. Use the same reader and choose the same action each time if offered. Close the first draft before scanning B so a subject left over from an earlier message cannot count as a match. There is no need to send either email."}
+      ]
+    },
+    {
+      "id":"compare",
+      "title":"Compare the decoded link with the draft",
+      "body":"Use a reader with a raw text or copy result option. Copy the complete value before opening it. A shortened banner that shows only the address cannot tell you whether the subject was encoded. If you cannot see the underlying text, record it as unknown rather than filling it in from the preview.\n\nThe table shows what the sample should produce. Enter your own observations in the blank rows, including which app actually opened. If you used your address, compare against that instead of the sample address. Use “no draft” when there was no compose window and “blank” for an empty field in an open draft. Copy any notes you want to keep before leaving this page.",
+      "items":[
+        {"title":"Read the first difference","body":"In B, the question mark starts the optional fields. The sequence %20 represents the space between Repair and request. The subject in the compose window should show ordinary words. A reader that displays a friendly space in its preview may simply be formatting the link. Check its raw view before treating that as an error."},
+        {"title":"A opens, but B does not","body":"Check whether B was recognized at all. Adding text can make the pattern denser at the same printed size. If the reader found the entire B link, try the direct B link in the table on the scanning phone. That skips the QR reader and asks the browser to open the sample email instead."},
+        {"title":"Neither scan opens a draft","body":"Try direct link A. If that works, repeat the scan with another reader, keeping the mail app fixed. If the direct link also fails, open your mail app manually and start a new message. Check that an account is configured and that the device or browser has an app assigned to email links. A working inbox alone does not prove that assignment."},
+        {"title":"Both tests work, but the old code still fails","body":"Read the old image with the successful reader. Compare the beginning of the link, every character of the address and the field names with your notes. If you find a typo in the encoded recipient, correct it in the generator and replace the distributed image. Editing the form cannot update a static code already on a tag."}
+      ]
+    },
+    {
+      "id":"text",
+      "title":"Why text or a contact card appears",
+      "body":"If an email QR code shows text instead of opening mail, look at the first characters. A bare repairs@example.org is text that some apps recognize as an address. It does not specify a compose action. A link beginning with mailto: does. If the original contains only the bare address, use A as the replacement pattern.\n\nIf the value already starts with mailto:, look for an email action in the reader’s menu. A reader may show the contents first and wait for permission to open another app. Test that action before copying anything into the To field. Pasting the entire link there can turn the subject instructions into part of an invalid address.",
+      "items":[
+        {"title":"When an email QR code opens Contacts instead of email","body":"Look for BEGIN:VCARD or a MECARD: prefix in the raw result. Those describe a contact. The email address is just one detail, like a phone number. If saving the person is the intended use, open the contact and select its email address. For a repair counter where visitors should go straight to a draft, replace the contact code with a mailto link."},
+        {"title":"When the result starts with a web address","body":"An https link points to a web page, which may offer a separate email button. If that page loads but its button fails, test the button independently. Do not follow an unfamiliar destination just to diagnose a label. Ask the issuer to confirm it or use a published contact address you trust."}
+      ]
+    },
+    {
+      "id":"missing",
+      "title":"When the subject or message goes missing",
+      "body":"Is the email QR code subject or body missing in the draft? First expand the compose window and check the actual subject line and message area. A signature added by the mail app is not evidence that the QR message arrived. For A and B, an otherwise empty message is exactly what you asked for.\n\nFor a missing subject, compare B with the original. If the original raw link has no subject parameter, there is nothing for the app to insert. If B contains subject=Repair%20request but the draft is blank, compare B’s direct link with its scan. A subject that disappears only on the scan suggests the reader changed what it passed along.",
+      "items":[
+        {"title":"Test the body with one more change","body":"Leave B’s recipient and subject in place. Enter just Can you repair my lamp? in Body. Save a third file, C-lamp.png. The link should now end with &body=Can%20you%20repair%20my%20lamp%3F. Check that the subject survives and that the message includes the final question mark. Record C separately so B remains your blank-body comparison."},
+        {"title":"Find where a long message breaks","body":"If C works, restore the original message one line at a time. Pay attention to the first character after the last word that survives. A literal ampersand can start another field in a hand-built link. Enter ordinary text such as parts & labor in the generator and look for %26 in the raw value. Typing %26 into the form yourself encodes the percent sign too."},
+        {"title":"Check what the file actually contains","body":"If the generator offered an excerpt and you downloaded it, compare against that shorter preview. No reader can recover the omitted ending. If the full line is present in the file but missing after two different readers open the same app, try another mail app with the same reader. Keep essential instructions visible beside the code if your visitors’ apps handle them differently."}
+      ]
+    },
+    {
+      "id":"retest",
+      "title":"Retest the final label before making copies",
+      "body":"Use the public mailbox and wording you plan to publish. Print one proof at the intended size, on the intended material, with the surrounding artwork. Put it where a customer would stand to scan it. A test on a flat sheet can miss a seam that cuts through the code once the label wraps around a handle.\n\nScan the print proof without the generator preview in sight. Read the address back from the draft, expanding any display name to reveal the mailbox. Check the subject and body against the approved wording, including any fields meant to stay empty. Only then mark the corresponding checks under the generator preview. If you edit a field, download a fresh image and repeat the proof.",
+      "items":[
+        {"title":"If someone else needs to reproduce the failure","body":"Give them the file name, print or screen source, phone, reader, chosen action and receiving app. A note like “B showed the full subject in the reader but opened a blank subject in Mail” tells them which step to repeat. Remove private details before sharing screenshots. For public labels, print a readable email address alongside the square so a visitor can still get in touch manually."}
+      ]
+    }
+  ]
+}
