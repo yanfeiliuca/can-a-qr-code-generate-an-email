@@ -1,24 +1,45 @@
 {
-  "title": "Privacy Policy | Can a QR Code Generate an Email",
-  "description": "Read how QR contents, account information and support messages are handled.",
+  "title": "Privacy Policy — Can a QR Code Generate an Email",
+  "description": "Privacy Policy for Can a QR Code Generate an Email: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "This policy explains how Can a QR Code Generate an Email handles the information you use to make a code or contact the site.",
+  "heroText": "This page states the privacy policy for Can a QR Code Generate an Email. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "privacy",
-      "title": "QR contents",
-      "body": "The free tool makes the code in your browser. Anyone who can scan a code you share can read what it contains, so leave private information out of public codes."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "The free tool makes the code in your browser. Anyone who can scan a code you share can read what it contains, so leave private information out of public codes. If you use the [contact form](/contact/), the site stores your reply email and message to respond to your request. Account and payment features are not available during the free launch. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "account-data",
-      "title": "Accounts and messages",
-      "body": "Your email address is used to confirm account access. Information you send through the contact form is used to respond to your request; use the [contact form for privacy requests](/contact/) as well."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Your browser processes the recipient, subject and message locally. Cloudflare hosts this site and stores contact requests for the site operator. For browser storage, see the [cookie policy](/cookies/)."
     },
     {
-      "id": "payments",
-      "title": "Payment information",
-      "body": "The payment provider handles card details; the site does not receive or store them. See the [cookie policy](/cookies/) for browser storage."
+      "id": "retention",
+      "title": "Retention",
+      "body": "The site does not keep your draft. Closing the page does not remove PNGs you downloaded or shared. Support messages remain stored until deleted. You can [request deletion](/contact/)."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Generating or downloading a QR code uploads no file. Usage counts exclude the contents of your draft."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2027-01-02"
+  }
 }

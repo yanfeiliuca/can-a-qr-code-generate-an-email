@@ -27,6 +27,7 @@ export function EmailQR({t}:{t:Words}){
  const [delivered,setDelivered]=useState(false);
  const [protect,setProtect]=useState(false);
  const recipient=useRef<HTMLInputElement>(null);
+ const pending=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
  const initialized=useRef(false);
  const sequence=useRef(0);
  const retry=useRef(false);
@@ -50,8 +51,8 @@ export function EmailQR({t}:{t:Words}){
  }
  useEffect(()=>{
   if(!valid)return;
-  const timer=setTimeout(()=>{void prepare(draft)},100);
-  return ()=>clearTimeout(timer);
+  pending.current=setTimeout(()=>{void prepare(draft)},100);
+  return ()=>clearTimeout(pending.current);
  },[draft]);
  async function prepare(input:Draft){
   const id=++sequence.current;
@@ -73,6 +74,7 @@ export function EmailQR({t}:{t:Words}){
  }
  async function save(){
   if(saving)return;
+  clearTimeout(pending.current);
   if(!valid){setError('invalid');recipient.current?.focus();return}
   const tags={tool:'email-qr',capability:'email-qr',operation:'generate',format:'png'};
   if(!isSample)track('task_start',{...tags,...(retry.current?{retry:true}:{})});
@@ -108,30 +110,31 @@ export function EmailQR({t}:{t:Words}){
  <div data-tool-id="email-qr" data-tool="email-qr" data-capability="email-qr" data-operation="generate" data-shipsite-manual-tasks="true" data-error={error||undefined} data-shipsite-sample={isSample?"true":undefined} data-state={busy||saving?'working':error||saveError?'error':current?'success':'idle'}>
  <div className={'compose'+(current?' paired':'')}>
  <form noValidate onSubmit={e=>{e.preventDefault();void save()}}>
- <Field label={t.recipient} htmlFor="recipient"><input ref={recipient} id="recipient" name="recipient" data-tool-input="recipient" type="email" required disabled={saving} placeholder={t.placeholder} value={draft.recipient} onChange={e=>change({...draft,recipient:e.target.value})} aria-invalid={invalid} aria-describedby={invalid?'address-help':undefined}/></Field>
+ <div className="address-pair"><div><Field label={t.recipient} htmlFor="recipient"><input ref={recipient} id="recipient" name="recipient" data-tool-input="recipient" type="email" required disabled={saving} placeholder={t.placeholder} value={draft.recipient} onChange={e=>change({...draft,recipient:e.target.value})} aria-invalid={invalid} aria-describedby={invalid?'address-help':undefined}/></Field>
  {invalid&&<p id="address-help" role="alert">{t.invalid}</p>}
- <Field label={`${t.subject} (${t.option})`} htmlFor="subject"><input id="subject" name="subject" data-tool-input="subject" disabled={saving} value={draft.subject} onChange={e=>change({...draft,subject:e.target.value})}/></Field>
- <Field label={`${t.body} (${t.option})`} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={saving} value={draft.body} onChange={e=>change({...draft,body:e.target.value})}/></Field>
+ </div><Field label={`${t.subject} (${t.option})`} htmlFor="subject"><input id="subject" name="subject" data-tool-input="subject" disabled={saving} value={draft.subject} onChange={e=>change({...draft,subject:e.target.value})}/></Field>
+ </div><Field label={`${t.body} (${t.option})`} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={saving} value={draft.body} onChange={e=>change({...draft,body:e.target.value})}/></Field>
  {error&&error!=='invalid'&&<p role="alert">{t[error as 'capacity'|'load'|'failed']}</p>}
  {excerpt&&<p role="status">{t.excerpt}</p>}
- <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
+ <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving||undefined} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
  {saveError&&<p role="alert">{t.exportError}</p>}
- <div className="utilities"><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
+ <div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving||isSample}>{t.try}</button><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
  {protect&&<p role="status">{t.protect}</p>}
  <p className="hint">{t.hint}</p>
+ {result&&!current&&<details className="previous"><summary>{t.stale}</summary><Code canvas={result.canvas} label={t.stale}/></details>}
  </form>
  {result&&current&&<div ref={proof} className="proof" data-tool-output="email-qr" data-state="result">
  <Code canvas={result.canvas} label={t.expected}/>
   <h2>{t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
  <details><summary>{t.proof}</summary>
  {[t.scanned,...fields.map(k=>`${t[k]} ${t.matched}`)].map((label,i)=><label key={label}><input type="checkbox" checked={checks[i]} disabled={i>0&&!checks[0]} onChange={()=>setChecks(checks.map((v,j)=>i===j?!v:i===0?false:v))}/>{label}</label>)}
- <p role="status">{checks.every(Boolean)?t.passed:t.pending}</p></details>
+ <p role="status">{checks.every(Boolean)?t.passed:t.pending}</p><a href="/new-page/#print-placement" target="_blank" rel="noopener">{t.placement}</a></details>
  {delivered&&<p role="status">{t.ready}</p>}
  {delivered&&!result.sample&&<ReviewInvitation delivery="own-delivered" label={t.review}><a href="/contact/">{t.review}</a></ReviewInvitation>}
  </div>}
  </div>
  </div>
  </ToolFrame>
- {example&&!current&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p><div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving}>{t.try}</button></div></div></div>}
+ {example&&!result&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p></div></div>}
  </>
 }

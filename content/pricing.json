@@ -1,6 +1,6 @@
 {
   "title": "Pricing for Email QR Codes | Can a QR Code Generate an Email",
-  "description": "Compare pricing for email QR codes: make an individual code free or choose a plan for saving and reusing batches.",
+  "description": "Compare pricing for email QR codes: make an individual code free or see upcoming plans for saving and reusing batches.",
   "h1": "Pricing for email QR codes",
   "heroText": "Pricing for email QR codes depends on who needs to reuse the work: make a one-off code, save batches for your own reprints, or share them with colleagues.",
   "ctas": [
@@ -8,45 +8,17 @@
       "label": "Make a free code",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Choose Plus monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "plus"
-    },
-    {
-      "label": "Choose Plus yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "plus_yearly"
-    },
-    {
-      "label": "Choose Team monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team"
-    },
-    {
-      "label": "Choose Team yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team_yearly"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Choose monthly or yearly billing.",
+      "body": "Free is available now. Monthly and yearly subscriptions are coming soon.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Five free uses per day before email registration is required to continue. Make a static code, check the preview and download a PNG."
+          "body": "$0. Make a static code, check the preview and download a PNG. No account is needed during the free launch."
         },
         {
           "title": "Plus",
@@ -100,7 +72,7 @@
     {
       "id": "payment",
       "title": "Payment",
-      "body": "Hosted checkout handles card details."
+      "body": "Paid plans are not available yet. When they launch, hosted checkout will handle card details."
     }
   ],
   "faq": [

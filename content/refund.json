@@ -1,24 +1,25 @@
 {
-  "title": "Refund Policy | Can a QR Code Generate an Email",
-  "description": "Check refund eligibility, how to make a request and what happens after cancellation.",
+  "title": "Refund Policy — Can a QR Code Generate an Email",
+  "description": "Refund Policy for Can a QR Code Generate an Email: data practices, commitments, and how to reach the operator.",
   "h1": "Refund Policy",
-  "heroText": "This policy applies to payments for Can a QR Code Generate an Email.",
+  "heroText": "The generator is free and paid plans are coming soon. This refund policy will apply to subscriptions when they become available.",
   "ctas": [],
   "sections": [
     {
       "id": "refund",
-      "title": "Unused paid allowance",
-      "body": "Request a full refund within 14 days of a charge if you have not used the paid allowance it covers. A used period or allowance is not refunded except where required by law."
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the [contact form](/contact/) with your order reference for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "requests",
-      "title": "Request a refund",
-      "body": "Use the [contact form](/contact/) with your order reference. If a fault on this site stops a paid feature from working, describe what failed and ask for a proportional refund."
-    },
-    {
-      "id": "cancellation",
-      "title": "Stop future charges",
-      "body": "Cancel in your account to stop renewal while retaining access through the period already paid for. Nothing in this policy limits your statutory consumer rights."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2027-01-02"
+  }
 }

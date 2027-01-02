@@ -66,3 +66,22 @@ body{line-height:1.55}h1,h2,h3{text-wrap:balance;letter-spacing:-.04em}p{text-wr
 
 h1,h2,h3,.ss-lead,.policy-title p{ text-wrap:balance }
 p,li{ text-wrap:pretty }
+
+/* Mail draft and print check */
+:root{--ink:#291520;--accent:#92003e;--text:#291520;--line:#be9ca9;--paper:#fff9f9;--font-body:'Asap Variable',sans-serif;--font-display:'Asap Condensed',sans-serif}
+body{font-family:var(--font-body);color:var(--ink);background:var(--paper)}
+h1,h2,h3,.wordmark{font-family:var(--font-display);font-weight:700;letter-spacing:-.012em}
+body .ss-header{background:white;color:var(--ink);border-bottom:1px solid var(--line)}
+.ss-header a,.ss-header .wordmark{color:var(--ink)}.ss-header a:hover,.ss-header [aria-current=page]{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+.address-pair,.contact-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.mailer.ss-tool{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.mailer form :is(input,textarea),.message-form :is(input,textarea){border:1px solid #704054;color:var(--ink);background:#fff;border-radius:6px;font:inherit;padding:.7rem;width:100%}
+body .ss-primary,.message-form button{background:#92003e;color:white;border-radius:8px;transition:background-color .12s ease-out}
+body .ss-primary:hover,.message-form button:hover{background:#74002e;color:white}body .ss-primary:active,.message-form button:active{background:#520021}
+body .mailer .ss-primary[aria-disabled=true]{background:#d780a3;color:#291520;border:2px solid #704054}
+.contact-layout{max-width:68rem;margin:auto;padding:2rem var(--gutter,5vw)}
+.jump{display:flex;gap:.4rem 1.25rem;flex-wrap:wrap}.jump a{display:inline-flex;align-items:center;min-height:44px}
+.method{list-style:decimal;padding-inline-start:1.6em}.method li{padding:.75rem 0}.method li::marker{font-weight:700;color:var(--accent)}
+.proof{animation:arrive 140ms ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}}
+@media(max-width:680px){.address-pair,.contact-layout{grid-template-columns:1fr;gap:.8rem}}
+@media(prefers-reduced-motion:reduce){.proof{animation:none}}

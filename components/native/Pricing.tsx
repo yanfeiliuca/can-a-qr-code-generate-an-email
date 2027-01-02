@@ -6,8 +6,8 @@ export default function Pricing({config,route,content}:NativeRouteProps){
  const t=uiStringsFor(config.language);
  return <><SiteHeader config={config} route={route}/><main id="main" className="policy pricing"><div className="policy-title ss-section"><h1>{content.h1}</h1><p>{inline(content.heroText)}</p></div>{content.sections?.map(s=><Section className={s.items?.length ? undefined : "brief"} key={s.id} id={s.id} title={s.title} lead={s.items?.length ? s.body : undefined}>{!s.items?.length && <p>{inline(s.body)}</p>}
  {s.items?.length ? <Plans>{s.items.map((plan,i)=>
-   <PlanCard key={i} name={plan.title} price={plan.price} period={i ? '/month' : undefined} terms={plan.body} featured={i===1}
-     action={i===0 ? <a href="/#email-qr">{content.ctas?.[0]?.label ?? t.toolName}</a> : undefined}/>
+   <PlanCard key={i} name={plan.title} price={plan.price} period={i ? '/month' : undefined} terms={plan.body} featured={i===0}
+     action={i===0 ? <a href="/#email-qr">{content.ctas?.[0]?.label ?? t.toolName}</a> : <strong>{t.qr.soon}</strong>}/>
  )}</Plans> : null}
  {s.table && <div className="ss-scroll"><table>
    <thead><tr>{s.table.columns.map(c=><th key={c} scope="col">{c}</th>)}</tr></thead>
