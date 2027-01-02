@@ -116,7 +116,8 @@ export function EmailQR({t}:{t:Words}){
  </div><Field label={`${t.body} (${t.option})`} htmlFor="body"><textarea id="body" name="body" data-tool-input="body" rows={3} disabled={saving} value={draft.body} onChange={e=>change({...draft,body:e.target.value})}/></Field>
  {error&&error!=='invalid'&&<p role="alert">{t[error as 'capacity'|'load'|'failed']}</p>}
  {excerpt&&<p role="status">{t.excerpt}</p>}
- <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving||undefined} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
+ <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving||undefined} aria-busy={saving}>{!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
+ {saving&&<p role="status">{t.downloading}</p>}
  {saveError&&<p role="alert">{t.exportError}</p>}
  <div className="utilities"><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
  {protect&&<p role="status">{t.protect}</p>}
