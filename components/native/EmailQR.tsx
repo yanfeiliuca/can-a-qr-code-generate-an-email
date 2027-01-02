@@ -134,7 +134,7 @@ export function EmailQR({t}:{t:Words}){
  {delivered&&!result.sample&&<ReviewInvitation delivery="own-delivered" label={t.review}><a href="/contact/">{t.review}</a></ReviewInvitation>}
  </div>}
  </div>
- {!result&&<div className="sample" data-shipsite-sample="true">{example&&<Code canvas={example} label={t.sample}/>}<div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving||isSample}>{t.try}</button><p>{t.notice}</p></div></div>}
+ {!result&&<div className="sample" data-shipsite-sample="true">{example&&<Code canvas={example} label={t.sample}/>}<div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><div className="ss-stack"><button className="ss-secondary" type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving||isSample}>{t.try}</button></div><p>{t.notice}</p></div></div>}
  </div>
  </ToolFrame>
 
