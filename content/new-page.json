@@ -53,6 +53,25 @@
           "body": "Check that the email body keeps meaningful line breaks and that the last line is present. Compare two mail apps before deciding whether text disappeared in the link or in one app’s handling of it."
         }
       ]
+    },
+    {
+      "id": "print-placement",
+      "title": "Where should I print my email QR code?",
+      "body": "Put the code on a flat, high-contrast part of the flyer beside the words “Scan to email the repair desk.” Print the email address underneath so readers can still reach you without a camera. Avoid folds, trim edges, glare and other codes.",
+      "steps": [
+        {
+          "title": "Compare two spots on the same flyer",
+          "body": "Print one proof with the code beside the contact block and another on a clear, easy-to-reach area near the repair offer. Use the same PNG, dimensions, paper, scale and printer settings. Keep a blank border at least four QR squares wide on every side. [DENSO WAVE’s sizing guide](https://www.qrcode.com/en/howto/code.html) calls this the quiet zone."
+        },
+        {
+          "title": "Scan both proofs at final size",
+          "body": "Put each flyer where customers will see it. Record the code width and height in millimetres, scanning distance and lighting. Try an iPhone and an Android phone. For each spot, note the phone and mail app, then compare To, Subject and Body separately with the expected draft. A scan alone doesn’t tell you whether all three fields match."
+        },
+        {
+          "title": "Choose the spot that passes the print test",
+          "body": "Use a position only if the physical proof opens the right draft under the intended conditions. If both fail, try the original PNG on screen. A digital check with TEC-IT or EZQR using the same fields can help isolate a draft problem, but it cannot test the paper. Change one print variable at a time and rescan. If the draft itself is wrong, [correct it in the generator](/#email-qr) before printing again."
+        }
+      ]
     }
   ],
   "faq": [

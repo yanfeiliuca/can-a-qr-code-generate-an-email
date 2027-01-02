@@ -1,4 +1,4 @@
-import {Section,inline,Closing} from '../Layout';
+import {Faq,Section,inline,Closing} from '../Layout';
 import {SiteHeader,SiteFooter} from '../site/SiteChrome';
 import type {NativeRouteProps} from './registry';
 import {uiStringsFor} from '@/lib/ui-strings';
@@ -15,6 +15,7 @@ export default function Troubleshooting({config,route,content}:NativeRouteProps)
  {s.steps&&<ol className="method">{s.steps.map(step=><li key={step.title}><h3>{step.title}</h3><p>{inline(step.body)}</p></li>)}</ol>}
  {s.items?.map(item=><div className="ss-flow" key={item.title}><h3>{item.title}</h3><p>{inline(item.body)}</p></div>)}
  </Section>)}
+ <Section title={t.questions}><Faq items={content.faq||[]}/></Section>
  <Closing title={t.replace} action={<a className="ss-primary" href="/#email-qr">{t.final}</a>}/>
  </main><SiteFooter config={config}/></>;
 }

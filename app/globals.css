@@ -57,7 +57,7 @@
 
 @font-face{font-family:"Space Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url(/space-grotesk.woff2) format("woff2")}
 
-:root{--text-muted:#425861;--accent-ink:#123b49;--radius-control:6px;--accent-soft:#dae9ed;--bad-ink:#801529}
+:root{--text-muted:color-mix(in srgb, var(--text) 76%, var(--background));--accent-ink:#123b49;--radius-control:6px;--accent-soft:#dae9ed;--bad-ink:#801529}
 body{line-height:1.55}h1,h2,h3{text-wrap:balance;letter-spacing:-.04em}p{text-wrap:pretty}.ss-header{background:white}.ss-header a:hover,.ss-header a[aria-current=page],.ss-footer a:hover{text-decoration:underline;text-underline-offset:.28em}.ss-header-drop{background:white;padding:16px;border-radius:6px}.wordmark{font-family:'Space Grotesk',sans-serif;font-weight:700}
 .compose{padding:clamp(8px,1vw,18px)}.compose form{gap:12px}.compose textarea{resize:vertical}.compose input:not([type=checkbox]),.compose textarea{min-height:48px;padding:9px 14px}.compose button.ss-primary{width:100%;font-weight:700}.utilities{display:flex;gap:24px;justify-content:center;margin-block:-8px}.utilities button,.proof a,.proof summary,#answer a{text-decoration:underline;text-underline-offset:4px;font-weight:600;min-height:44px}.utilities button:hover,.proof summary:hover{color:#041f28;text-decoration-thickness:3px}.compose [role=alert]{font-weight:600;color:#761525}.proof{background:white;border-radius:8px}.proof h2{margin-block:12px}.proof dl div{grid-template-columns:minmax(5em,auto) minmax(0,1fr);margin-block:4px}.proof dt{width:8em}.proof summary{padding-top:14px}.sample{background:#e6edf0;width:100%;border-radius:12px;margin:24px auto 0}.sample p{margin-top:8px;font-size:16px}.compose :disabled{cursor:not-allowed;opacity:.68}.utilities button:disabled{background:none}.compose textarea:focus,.compose input:focus{outline:3px solid #10262d;outline-offset:2px}
 @media(max-width:760px){.compose{padding:0;gap:16px}.compose form{gap:10px}.compose textarea{height:80px}.hint{font-size:15px}.sample{align-items:center;text-align:center}.sample .code{width:150px}.proof dt{width:auto}.wordmark{max-width:214px}}
@@ -85,3 +85,8 @@ body .mailer .ss-primary[aria-disabled=true]{background:#d780a3;color:#291520;bo
 .proof{animation:arrive 140ms ease-out}@keyframes arrive{from{opacity:0;transform:translateY(4px)}}
 @media(max-width:680px){.address-pair,.contact-layout{grid-template-columns:1fr;gap:.8rem}}
 @media(prefers-reduced-motion:reduce){.proof{animation:none}}
+@font-face{font-family:Asap;font-style:normal;font-weight:100 900;font-display:swap;src:url(/asap.woff2) format('woff2')}
+@font-face{font-family:'Asap Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/asap-condensed.woff2) format('woff2')}
+.ss-footer :is(a,strong,.wordmark){color:var(--ink)}.ss-header :focus-visible,.ss-footer :focus-visible,main :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+main a:not(.ss-primary){text-decoration:underline;text-underline-offset:.2em}.guide .jump{border-top:1px solid var(--line);padding-top:.8rem}.guide .jump a{font-weight:600}
+#print-placement{scroll-margin-top:1rem}

@@ -215,6 +215,15 @@ export default {
       if(path==='/api/auth/me')return Response.json({signedIn:false},options);
       return Response.json({error:'not_found'},{...options,status:404});
     }
+    // Keep the requested print-guide URL shareable without a second indexed article.
+    const url = new URL(request.url);
+    if (/^\/where-should-i-print-my-email-qr-code\/?$/.test(url.pathname) && ['GET','HEAD'].includes(request.method)) {
+      url.pathname='/new-page/'; url.hash='print-placement';
+      const headers=new Headers({Location:url.href,'X-Content-Type-Options':'nosniff','Strict-Transport-Security':'max-age=31536000','X-Frame-Options':'DENY'});
+      if(env.SHIPSITE_ENVIRONMENT!=='production')headers.set('X-Robots-Tag','noindex, nofollow');
+      if(env.CF_VERSION_METADATA?.id)headers.set('X-Shipsite-Worker-Version',env.CF_VERSION_METADATA.id);
+      return new Response(null,{status:308,headers});
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     if(env.SHIPSITE_ENVIRONMENT!=='production')headers.set('X-Robots-Tag','noindex, nofollow');
