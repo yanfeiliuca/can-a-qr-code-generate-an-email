@@ -23,10 +23,13 @@ export async function siteApi(request,env){
   await env.DB.prepare('INSERT INTO shipsite_contact_messages(id,path,payload,created_at) VALUES(?,?,?,?)').bind(id('msg_'),'/contact/',JSON.stringify({name:String(data.name||'').slice(0,100),email,message}),now).run();
  }else{
   const {name,path}=data;
-  if(typeof name!=='string'||!/^[a-z][a-z0-9_]{1,39}$/.test(name)||['checkout_started','purchase','refund','checkout_completed'].includes(name))return send(false,400);
+  if(typeof name!=='string'||!/^[a-z][a-z0-9_]{1,39}$/.test(name)||['checkout_started','purchase','refund','checkout_completed','paid_task','checkout_expired','payment_failed','checkout_error'].includes(name))return send(false,400);
   const props={};
+  const version=data.props?.site_version_id;
+  if(typeof version==='string'&&/^ver_[a-zA-Z0-9_.-]{1,124}$/.test(version))props.site_version_id=version;
+  if(name==='page_view'&&data.props?.entrance===true)props.entrance=true;
   for(const [key,value] of Object.entries(data.props||{})){
-   if(!/^(site_version_id|retry|probe|tool|tool_id|operation|capability|reason|error|code|format|where|moment|offer|variant|experiment|plan|tier|duration_ms|action|source|funnel|step|product|result|status|language|locale)$/.test(key))continue;
+   if(!/^(retry|probe|tool|tool_id|operation|capability|reason|error|code|format|where|moment|offer|variant|experiment|plan|tier|duration_ms|action|source|funnel|step|product|result|status|language|locale)$/.test(key))continue;
    if(['string','boolean','number'].includes(typeof value)&&String(value).length<=160)props[key]=value;
   }
   if(request.headers.get('x-shipsite-probe')==='1'||request.headers.has('x-shipsite-qa-visit'))props.probe=1;
