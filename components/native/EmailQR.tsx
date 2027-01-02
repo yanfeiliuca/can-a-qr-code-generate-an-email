@@ -118,14 +118,14 @@ export function EmailQR({t}:{t:Words}){
  {excerpt&&<p role="status">{t.excerpt}</p>}
  <PrimaryAction data-jtbd-action="generate" type="submit" data-tool-run="email-qr" data-tool-download="png" aria-disabled={!valid||saving||undefined} aria-busy={saving}>{saving?t.downloading:!valid?t.missing:excerpt?t.excerptDownload:t.download}</PrimaryAction>
  {saveError&&<p role="alert">{t.exportError}</p>}
- <div className="utilities"><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving||isSample}>{t.try}</button><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
+ <div className="utilities"><button type="button" onClick={clear} disabled={saving||!hasText}>{t.clear}</button></div>
  {protect&&<p role="status">{t.protect}</p>}
  <p className="hint">{t.hint}</p>
  {result&&!current&&<details className="previous"><summary>{t.stale}</summary><Code canvas={result.canvas} label={t.stale}/></details>}
  </form>
  {result&&current&&<div ref={proof} className="proof" data-tool-output="email-qr" data-state="result">
  <Code canvas={result.canvas} label={t.expected}/>
-  <h2>{t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
+  <h2>{result.sample?t.sample:t.expected}</h2><dl>{fields.map(key=><div key={key}><dt>{t[key]}</dt><dd>{result.draft[key]||t.blank}</dd></div>)}</dl>
  <details><summary>{t.proof}</summary>
  {[t.scanned,...fields.map(k=>`${t[k]} ${t.matched}`)].map((label,i)=><label key={label}><input type="checkbox" checked={checks[i]} disabled={i>0&&!checks[0]} onChange={()=>setChecks(checks.map((v,j)=>i===j?!v:i===0?false:v))}/>{label}</label>)}
  <p role="status">{checks.every(Boolean)?t.passed:t.pending}</p><a href="/new-page/#print-placement" target="_blank" rel="noopener">{t.placement}</a></details>
@@ -133,8 +133,9 @@ export function EmailQR({t}:{t:Words}){
  {delivered&&!result.sample&&<ReviewInvitation delivery="own-delivered" label={t.review}><a href="/contact/">{t.review}</a></ReviewInvitation>}
  </div>}
  </div>
+ {!result&&<div className="sample" data-shipsite-sample="true">{example&&<Code canvas={example} label={t.sample}/>}<div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><button type="button" data-shipsite-sample="true" onClick={fillExample} disabled={saving||isSample}>{t.try}</button><p>{t.notice}</p></div></div>}
  </div>
  </ToolFrame>
- {example&&!result&&<div className="sample" data-shipsite-sample="true"><Code canvas={example} label={t.sample}/><div><h2>{t.sample}</h2><p>{sample.recipient}<br/>{t.subject}: {sample.subject}<br/>{t.body}: {t.blank}</p><p>{t.notice}</p></div></div>}
+
  </>
 }

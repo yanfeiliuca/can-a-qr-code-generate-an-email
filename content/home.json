@@ -3,7 +3,13 @@
   "description": "Can a QR code generate an email? Make a free code for a prefilled draft. Check the editable repair example before you download your own PNG.",
   "h1": "Can a QR code generate an email?",
   "heroText": "Yes. Can a QR Code Generate an Email gives repair shops and other small businesses a free way to put an email draft behind a scan, so customers don't have to type an address from a sign.",
-  "ctas": [],
+  "ctas": [
+    {
+      "label": "Make the final email QR code",
+      "href": "#email-qr",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "repair-example",
@@ -234,11 +240,11 @@
       "items": [
         {
           "title": "Plus",
-          "body": "$5 a month or $50 a year, with usage per month: 300, saved batches: 20, seats: 1. 7-day local trial for new customers; workspace saving starts after payment."
+          "body": "$5 a month or $50 a year for 1 seat. Save up to 20 batches and get 300 uses per month. 7-day local trial for new customers; workspace saving starts after payment."
         },
         {
           "title": "Team",
-          "body": "$12 a month or $120 a year, with usage per month: 1500, saved batches: 100, seats: 5. See the [workspace plans](/pricing/) if colleagues need to work with the same batches."
+          "body": "Share up to 100 saved batches across 5 seats. Team includes 1500 uses per month for $12 monthly or $120 yearly. Compare [workspace plans](/pricing/)."
         },
         {
           "title": "Site ownership",

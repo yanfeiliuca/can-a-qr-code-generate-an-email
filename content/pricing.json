@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Free is available now. Monthly and yearly subscriptions are coming soon.",
+      "body": "Free is available now. Monthly and yearly subscriptions are coming soon. Save 17% with yearly billing on either paid plan.",
       "items": [
         {
           "title": "Free",
@@ -22,19 +22,11 @@
         },
         {
           "title": "Plus",
-          "body": "$5 a month. Reuse saved work. Includes 300 uses per month, 20 saved batches and 1 seat. 7-day local trial for new customers; workspace saving starts after payment."
-        },
-        {
-          "title": "Plus yearly",
-          "body": "$4.17 a month equivalent, billed $50 yearly (save 17%). Includes 300 uses per month, 20 saved batches and 1 seat. 7-day local trial for new customers; workspace saving starts after payment."
+          "body": "$5 a month. Plus yearly: $4.17 a month equivalent, billed $50 yearly. Reuse saved work. Includes 300 uses per month, 20 saved batches and 1 seat. 7-day local trial for new customers; workspace saving starts after payment."
         },
         {
           "title": "Team",
-          "body": "$12 a month. Share batches across colleagues. Includes 1500 uses per month, 100 saved batches and 5 seats."
-        },
-        {
-          "title": "Team yearly",
-          "body": "$10 a month equivalent, billed $120 yearly (save 17%). Includes 1500 uses per month, 100 saved batches and 5 seats."
+          "body": "$12 a month. Team yearly: $10 a month equivalent, billed $120 yearly. Share 100 saved batches and 1500 uses per month across 5 seats."
         }
       ]
     },
