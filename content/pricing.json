@@ -1,51 +1,79 @@
 {
-  "title": "Pricing: Free, Plus and Team Plans for Email QR Codes",
-  "description": "Make email QR codes free, or pay for saved batches and team sign-off. Plus is $5 a month, Team is $12 a month, with a 7-day trial on Plus.",
+  "title": "Pricing for Email QR Codes | Can a QR Code Generate an Email",
+  "description": "Compare pricing for email QR codes: make an individual code free or choose a plan for saving and reusing batches.",
   "h1": "Pricing for email QR codes",
-  "heroText": "Free covers a single code from address to PNG. Plus and Team are coming soon. Plus is for one person who reprints labels, and Team is for repair businesses where several people sign off.",
+  "heroText": "Pricing for email QR codes depends on who needs to reuse the work: make a one-off code, save batches for your own reprints, or share them with colleagues.",
   "ctas": [
     {
-      "label": "Make a free email QR code",
-      "href": "/#email-qr",
+      "label": "Make a free code",
+      "href": "/",
       "primary": true
+    },
+    {
+      "label": "Choose Plus monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus"
+    },
+    {
+      "label": "Choose Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus_yearly"
+    },
+    {
+      "label": "Choose Team monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team"
+    },
+    {
+      "label": "Choose Team yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team_yearly"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Monthly billing is shown first; the yearly view sits behind the billing toggle. Save 17% on Plus or Team with yearly billing.",
+      "body": "Choose monthly or yearly billing.",
       "items": [
         {
-          "title": "Free, $0",
-          "body": "For a one-off code. Recipient, subject and body, a preview and a watermark-free PNG. No account required."
+          "title": "Free",
+          "body": "$0. Five free uses per day before email registration is required to continue. Make a static code, check the preview and download a PNG."
         },
         {
-          "title": "Plus, $5 a month",
-          "body": "Coming soon. For one person who reprints labels. Your saved drafts are there next time, and you can do a whole batch from a pasted list. 7-day free trial for new customers."
+          "title": "Plus",
+          "body": "$5 a month. Reuse saved work. Includes 300 uses per month, 20 saved batches and 1 seat. 7-day local trial for new customers; workspace saving starts after payment."
         },
         {
-          "title": "Plus yearly, $4.17 a month",
-          "body": "Coming soon. Same as Plus, billed $50 yearly."
+          "title": "Plus yearly",
+          "body": "$4.17 a month equivalent, billed $50 yearly (save 17%). Includes 300 uses per month, 20 saved batches and 1 seat. 7-day local trial for new customers; workspace saving starts after payment."
         },
         {
-          "title": "Team, $12 a month",
-          "body": "Coming soon. For a repair business with several shops. A colleague approves the print check before it goes to the printer, and saved batches are shared across shops."
+          "title": "Team",
+          "body": "$12 a month. Share batches across colleagues. Includes 1500 uses per month, 100 saved batches and 5 seats."
         },
         {
-          "title": "Team yearly, $10 a month",
-          "body": "Coming soon. Same as Team, billed $120 yearly."
+          "title": "Team yearly",
+          "body": "$10 a month equivalent, billed $120 yearly (save 17%). Includes 1500 uses per month, 100 saved batches and 5 seats."
         }
       ]
     },
     {
-      "id": "compare",
-      "title": "What separates the plans",
-      "body": "Limits per plan.",
+      "id": "comparison",
+      "title": "Compare plans",
+      "body": "Compare how you can work with batches.",
       "table": {
-        "caption": "Plan limits",
+        "caption": "Batch workflow by plan",
         "columns": [
-          "Feature",
+          "Workflow",
           "Free",
           "Plus",
           "Team"
@@ -53,103 +81,40 @@
         "rows": [
           {
             "cells": [
-              "Codes per month",
-              "150",
-              "300",
-              "1500"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Saved batches",
-              "None",
-              "20",
-              "100"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Seats",
-              "1",
-              "1",
-              "5"
-            ],
-            "status": "working"
-          },
-          {
-            "cells": [
-              "Colleague approval",
+              "Saved workspace",
               "No",
-              "No",
-              "Yes"
+              "Individual",
+              "Shared"
             ],
-            "status": "working"
+            "status": "unconfirmed",
+            "recordKey": "saved-workspace",
+            "evidenceRefs": [
+              "ev_320"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://qr2email.app/pricing/"
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
-      "id": "trust",
-      "title": "Paid plans: Coming soon",
-      "body": "Checkout is not available yet. You can make and download a single code for free."
+      "id": "payment",
+      "title": "Payment",
+      "body": "Hosted checkout handles card details."
     }
   ],
   "faq": [
     {
-      "question": "When am I charged?",
-      "answer": "When paid plans launch, Plus will start with a 7-day free trial for new customers, and the checkout shows the charge date and renewal price before you pay. Other plans are charged at checkout and renew each month or year."
+      "question": "When does billing renew?",
+      "answer": "You pay in advance for the billing period you choose. The subscription renews at the end of that period, and checkout shows the charge and any applicable tax before you pay."
     },
     {
-      "question": "Can I cancel anytime?",
-      "answer": "Once subscriptions are available, cancel from your account and the plan stays active to the end of the period you paid for, then stops renewing."
+      "question": "What happens if I cancel?",
+      "answer": "Cancel from your account to stop renewal. Access continues through the period you already paid for."
     },
     {
-      "question": "Can I get a refund?",
-      "answer": "Refund eligibility and timing are in the [refund policy](/refund/). Write through the [contact page](/contact/) with your order details."
-    },
-    {
-      "question": "Do I need a plan to download a PNG?",
-      "answer": "No. A single code and its PNG stay free; paid plans are for repeat, batch and team work."
+      "question": "How do I request a refund?",
+      "answer": "Check the [refund policy](/refund/) for eligibility, then [send a billing message](/contact/) with your order reference."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Can a QR Code Generate an Email",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Web browser",
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Plus",
-            "price": "5",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Plus yearly",
-            "price": "50",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Team",
-            "price": "12",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Team yearly",
-            "price": "120",
-            "priceCurrency": "USD"
-          }
-        ]
-      }
-    ]
-  }
+  ]
 }

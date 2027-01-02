@@ -1,61 +1,37 @@
 {
-  "title": "Can a QR Code Generate an Email: Contact",
-  "description": "Write to the site about a wrong result, a missing feature, a billing question or a privacy request, using the message form on this page.",
+  "title": "Contact | Can a QR Code Generate an Email",
+  "description": "Send a message about a QR result, a plan, a feature request or your information.",
   "h1": "Contact",
-  "heroText": "Use the message form on this page. Say which kind of message it is and what you did, so it can be acted on.",
-  "ctas": [
-    {
-      "label": "Back to the email QR tool",
-      "href": "/",
-      "primary": false
-    }
-  ],
+  "heroText": "Write to the owner of Can a QR Code Generate an Email through the form on this page.",
+  "ctas": [],
   "sections": [
     {
-      "id": "wrong-result",
-      "title": "A result looks wrong",
-      "body": "Tell us what you typed in the recipient, subject line and message body, and what the email draft showed when you scanned it.",
+      "id": "contact",
+      "title": "What to include",
+      "body": "Use a sample without private inbox details when you describe a problem.",
       "items": [
         {
-          "title": "Include",
-          "body": "Your phone and mail app, and what you expected. For the repair request example, say which of the three parts opened differently."
+          "title": "QR result",
+          "body": "Include the sample text, what you expected the draft to contain and what opened instead. Name the device and mail app if you know them."
         },
         {
-          "title": "Print proof",
-          "body": "If a printed code fails, say the print size. A PNG download on screen is not the same test as a print proof, and a screen scan can pass where paper fails."
-        }
-      ]
-    },
-    {
-      "id": "features-and-billing",
-      "title": "Features and billing",
-      "body": "Missing features, plan questions and charges each get a reply.",
-      "items": [
-        {
-          "title": "Missing feature",
-          "body": "Describe the job you were trying to do, not only the control you wanted."
+          "title": "Feature request",
+          "body": "Describe the print or reprint job you need to finish and where you get stuck."
         },
         {
           "title": "Billing",
-          "body": "Name the plan and the charge date. Cancelling and refunds are explained on the [refunds page](/refund/)."
+          "body": "Include the order reference and charge date, not your card details. Check the [refund policy](/refund/) for refund requests."
+        },
+        {
+          "title": "Privacy",
+          "body": "Say which information you want to access or remove. See the [privacy policy](/privacy/) for how the site handles messages."
         }
       ]
     },
     {
-      "id": "privacy-requests",
-      "title": "Privacy requests",
-      "body": "For a question about your data or a deletion request, say so in the first line and the email you signed up with. The [privacy policy](/privacy/) says what is held."
-    },
-    {
-      "id": "cannot-help",
-      "title": "What we cannot help with",
-      "body": "We cannot read or change a code you printed, and we cannot recover messages sent from a mail app, since the site never sends email."
+      "id": "scope",
+      "title": "Mail app support",
+      "body": "The owner cannot change another provider’s mailbox settings or recover undelivered mail. For a draft that will not open, start with the [email QR troubleshooting guide](/new-page/)."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "ContactPage",
-    "name": "Contact",
-    "url": "https://site.example/contact/"
-  }
+  ]
 }

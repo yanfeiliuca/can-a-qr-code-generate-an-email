@@ -1,64 +1,24 @@
 {
   "title": "Privacy Policy | Can a QR Code Generate an Email",
-  "description": "What Can a QR Code Generate an Email handles, how long it is kept, who processes it and how to ask for deletion.",
-  "h1": "Privacy policy",
-  "heroText": "Can a QR Code Generate an Email is an independent site run by its owner. It handles only what you give the tool, your sign-in email and checkout records.",
-  "ctas": [
-    {
-      "label": "Make an email QR code",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "description": "Read how QR contents, account information and support messages are handled.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains how Can a QR Code Generate an Email handles the information you use to make a code or contact the site.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-we-handle",
-      "title": "What we handle",
-      "body": "Three kinds of information pass through the site.",
-      "items": [
-        {
-          "title": "What you type into the tool",
-          "body": "The recipient, subject and body are processed in your own browser to draw the code. They are used only for that request and are not kept unless you save them."
-        },
-        {
-          "title": "Account email",
-          "body": "If you sign up or sign in, your email is used for sign-in, purchases and the receipts and notices that go with them. It is kept while the account is open and deleted on request."
-        },
-        {
-          "title": "Payment details",
-          "body": "Checkout is hosted by a payment provider. Card details go to them and are never held by this site."
-        }
-      ]
+      "id": "privacy",
+      "title": "QR contents",
+      "body": "The free tool makes the code in your browser. Anyone who can scan a code you share can read what it contains, so leave private information out of public codes."
     },
     {
-      "id": "processors",
-      "title": "Who processes it",
-      "body": "The sign-in provider handles account emails and the hosted payment provider handles payments. Your browser handles what you type into the tool."
+      "id": "account-data",
+      "title": "Accounts and messages",
+      "body": "Your email address is used to confirm account access. Information you send through the contact form is used to respond to your request; use the [contact form for privacy requests](/contact/) as well."
     },
     {
-      "id": "cookies-rights",
-      "title": "Cookies and your rights",
-      "body": "The site uses only the cookies sign-in and checkout need, with no advertising or tracking cookies; see the [cookie policy](/cookies/).",
-      "items": [
-        {
-          "title": "Access and deletion",
-          "body": "You can ask what we hold, correct it or have it deleted. Write through the form on the [contact page](/contact/) and say which request you are making."
-        },
-        {
-          "title": "Independence",
-          "body": "This site is independent and not affiliated with any brand it names."
-        }
-      ]
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "payments",
+      "title": "Payment information",
+      "body": "The payment provider handles card details; the site does not receive or store them. See the [cookie policy](/cookies/) for browser storage."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy policy"
-  }
+  ]
 }

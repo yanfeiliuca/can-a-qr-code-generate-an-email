@@ -1,62 +1,19 @@
 {
-  "title": "Can a QR Code Generate an Email: Cookie Policy",
-  "description": "Which cookies and browser storage the email QR code site uses, why, and how to clear them.",
-  "h1": "Cookie policy",
-  "heroText": "The site keeps its cookies to a minimum: what a sign-in or a paid plan needs, and nothing that follows you around other sites.",
-  "ctas": [
-    {
-      "label": "Make an email QR code",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Cookie Policy | Can a QR Code Generate an Email",
+  "description": "Learn what browser storage does and what happens when you clear it.",
+  "h1": "Cookies and browser storage",
+  "heroText": "This policy explains browser storage on Can a QR Code Generate an Email.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-we-store",
-      "title": "What is stored",
-      "body": "Storage in your browser keeps the site working while you use it.",
-      "items": [
-        {
-          "title": "Session",
-          "body": "A session cookie keeps you signed in when you have an account, and lets the server check your plan before a paid result is handed over."
-        },
-        {
-          "title": "Preferences",
-          "body": "Browser storage may remember simple choices so the page opens the way you left it."
-        },
-        {
-          "title": "Your draft",
-          "body": "The recipient, subject line and message body you type stay on your device while you build the code."
-        }
-      ]
+      "id": "cookies",
+      "title": "Keeping your session",
+      "body": "Browser storage can keep account sessions active between page visits. The [privacy policy](/privacy/) covers information associated with your account."
     },
     {
-      "id": "what-we-do-not-do",
-      "title": "What we do not do",
-      "body": "No advertising cookies are set, and the site does not sell what it stores.",
-      "items": [
-        {
-          "title": "Payments",
-          "body": "Card details are entered with the payment provider at checkout and never touch this site's pages."
-        }
-      ]
-    },
-    {
-      "id": "your-choices",
-      "title": "Your choices",
-      "body": "You can delete cookies in your browser settings at any time.",
-      "items": [
-        {
-          "title": "Effect of clearing",
-          "body": "Clearing them signs you out. The free tool keeps working. For how data is handled beyond cookies, read the [privacy policy](/privacy/), or ask through the [contact form](/contact/)."
-        }
-      ]
+      "id": "browser-settings",
+      "title": "Clearing site data",
+      "body": "You can remove stored site data in your browser settings. Clearing it may sign you out; it cannot remove copies of QR images you already downloaded or shared."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie policy",
-    "url": "https://site.example/cookies/"
-  }
+  ]
 }

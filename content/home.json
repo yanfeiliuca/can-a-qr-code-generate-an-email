@@ -1,132 +1,273 @@
 {
   "title": "Can a QR Code Generate an Email? Make One Free",
-  "description": "Yes: a QR code can open a ready-to-send email. Enter a recipient, subject and body, preview the code and download a free PNG. Nothing is sent on scan.",
+  "description": "Can a QR code generate an email? Make a free code for a prefilled draft. Check the editable repair example before you download your own PNG.",
   "h1": "Can a QR code generate an email?",
-  "heroText": "Yes. A QR code can hold a recipient address, a subject line and a message body, so a scan opens a ready-to-edit draft in the visitor's mail app. Make one free above, with no sign-in and no watermark on the PNG.",
-  "ctas": [
-    {
-      "label": "Add a recipient email",
-      "href": "#email-qr",
-      "primary": true
-    },
-    {
-      "label": "See the paid plans",
-      "href": "/pricing/",
-      "primary": false
-    }
-  ],
+  "heroText": "Yes. Can a QR Code Generate an Email gives repair shops and other small businesses a free way to put an email draft behind a scan, so customers don't have to type an address from a sign.",
+  "ctas": [],
   "sections": [
     {
-      "id": "tool",
-      "title": "Make your email QR code",
-      "body": "Type a recipient, add a subject and a short message if you want one, then check the preview and download the PNG. The repair example fills in repairs@example.org, the subject Repair request and an empty body, and you can edit all three. That address is a placeholder for practice: before you print, [swap in a public mailbox you manage](https://www.iana.org/help/example-domains)."
-    },
-    {
-      "id": "static-email-qr",
-      "title": "What a static code publishes",
-      "body": "This tool makes a static QR code: the recipient address, subject and message body are written into the pattern as a [mailto link](https://www.rfc-editor.org/rfc/rfc6068.html), and the code cannot be edited after it is printed. Anyone who scans it can read every word you typed.",
-      "items": [
-        {
-          "title": "Public by design",
-          "body": "The code carries no account and no tracking. It holds exactly the text you entered, which is why a personal inbox does not belong on a printed label."
-        },
-        {
-          "title": "Keep the body short",
-          "body": "Every extra character makes the pattern denser and harder for a phone camera to read at small sizes. A subject line often does the job; leave the body empty if you can."
-        },
-        {
-          "title": "Fixed once printed",
-          "body": "If the address changes, the printed code still points at the old one. Make a new code and reprint, and check it before the whole run goes out."
-        }
-      ]
-    },
-    {
-      "id": "scan-and-open",
-      "title": "What happens on scan",
-      "body": "A phone camera reads the code and offers to open the mail app with the draft filled in. The person scanning still has to press send, so nothing leaves their phone until they do.",
+      "id": "repair-example",
+      "title": "Try the repair example",
+      "body": "Start with the editable repair example. It gives you a known input for an email QR code draft check before you decide what to put on your own sign.",
       "steps": [
         {
-          "title": "Scan the preview on screen",
-          "body": "Point an iPhone and an Android phone at the preview. Each should open a draft with the recipient, subject and body you expect."
+          "title": "Record the starting draft",
+          "body": "The example uses repairs@example.org as the recipient, Repair request as the subject, and an empty email body. The address uses an [IANA example domain](https://www.iana.org/help/example-domains); treat it as practice, not a delivery test."
         },
         {
-          "title": "Scan the printed size",
-          "body": "Print one at the real size and scan it again. A code that works on screen can fail once shrunk onto a label."
+          "title": "Change one field",
+          "body": "Enter Item to repair: in the body, leaving the other entries alone. In the preview, check that the new line appears alongside the original address and subject. This isolates the change you just made."
         },
         {
-          "title": "Check the sent folder",
-          "body": "Send the draft to yourself, then look in your sent folder. Confirm the address and wording match what you meant to publish."
+          "title": "Read the draft back",
+          "body": "Scan the current preview from another device. The expected draft has repairs@example.org in To, Repair request in Subject, and Item to repair: in the message. Stop there rather than sending this example."
+        },
+        {
+          "title": "Try a missing field",
+          "body": "Remove the sample message and inspect the new preview for Blank. That word describes the empty field; it is not an instruction for the customer to type Blank in the draft."
+        },
+        {
+          "title": "Keep the two checks separate",
+          "body": "The on-screen preview helps you compare your entries. Opening the draft on another device checks what its camera and mail app actually do with the code. Record which check you performed when sharing feedback."
         }
       ]
     },
     {
-      "id": "how-to-make",
-      "title": "How to make one",
-      "body": "Four steps take you from an address to a file you can print.",
+      "id": "how-it-works",
+      "title": "From scan to draft",
+      "body": "A static QR code from this tool contains a [mailto link](https://www.rfc-editor.org/rfc/rfc6068.html). The link tells a compatible mail app what to put in a new message.",
       "steps": [
         {
-          "title": "Enter the recipient address",
-          "body": "Type the one mailbox that should receive replies."
+          "title": "Read the pattern",
+          "body": "The camera or scanner first interprets the pattern as text. A visible square in the viewfinder is not yet a successful read. Wait for the device to present something it can open."
         },
         {
-          "title": "Add a subject and body",
-          "body": "Both are optional and plain text only. A subject such as Repair request tells the reader what the message is about."
+          "title": "Open the mail app",
+          "body": "Follow the camera's prompt. The device needs an app configured to handle email links, and its choice may differ from the service the scanner uses for email on a computer."
         },
         {
-          "title": "Check the preview",
-          "body": "The code redraws as you type, so you can see when extra text makes it crowded."
+          "title": "Review before sending",
+          "body": "Can a QR code generate an email without the customer's approval? It can prepare the draft, but it does not send the message. The customer can revise it, select a sending account, or leave."
         },
         {
-          "title": "Download the PNG",
-          "body": "The PNG download has no watermark; place the image on your label, flyer or card."
+          "title": "Identify the stopping point",
+          "body": "If the phone reads the pattern but lands somewhere unexpected, note what appeared before the handoff. A missing camera prompt and a prompt that opens the wrong app are different problems to report."
         }
       ]
     },
     {
-      "id": "ways-to-use",
-      "title": "Where an email code helps",
-      "body": "It works where typing an address on a phone is a nuisance.",
+      "id": "recipient",
+      "title": "Choose the reply desk",
+      "body": "Pick the recipient address by following the work after the scan. The best address on the sign is the one where someone can act on that particular request.",
       "items": [
         {
-          "title": "Repair and service labels",
-          "body": "Put a code on a device tag so a customer can write to the shop with the subject already filled in."
+          "title": "One counter, one mailbox",
+          "body": "For a repair desk, use the mailbox that handles incoming repairs rather than the address used for invoices. That lets the person on duty start with the request instead of forwarding it."
         },
         {
-          "title": "Business cards and flyers",
-          "body": "Readers reach you in one scan instead of copying a printed address."
+          "title": "Cover days off",
+          "body": "If a sign refers to a particular employee, decide who will handle incoming mail when that person is away. A shared shop address can keep a vacation or staff change from interrupting intake."
         },
         {
-          "title": "Event and shop signs",
-          "body": "Visitors can ask a question or request a callback from a poster."
+          "title": "Separate branches deliberately",
+          "body": "When branches keep separate inboxes, match each branch's artwork to its own mailbox. Ask the person who handles that branch's mail to confirm the spelling instead of relying on a location name in the filename."
+        },
+        {
+          "title": "Prefer a public address",
+          "body": "Use a mailbox you are comfortable posting at the counter. If staff reply from personal addresses, decide separately whether those addresses should ever appear in materials customers can take away."
+        },
+        {
+          "title": "Look for near matches",
+          "body": "Read the portion before and after the at sign separately. Check easy-to-miss differences such as repair versus repairs or a branch abbreviation that resembles another location's initials."
         }
       ]
     },
     {
-      "id": "make-it-now",
-      "title": "Make yours now",
-      "body": "Scroll up and enter your address to get the PNG."
+      "id": "subject",
+      "title": "Make the subject useful",
+      "body": "A prefilled subject is useful when it sorts the request into a recognizable job. Write it for the person who reads the inbox, not as a second sign headline.",
+      "items": [
+        {
+          "title": "Name the request",
+          "body": "For a bike shop, Wheel repair inquiry tells a mechanic which part needs attention; Contact us does not. Choose that level of detail only if the code is posted where wheel repair is the reason to write."
+        },
+        {
+          "title": "Keep routing words stable",
+          "body": "If the desk uses a subject to sort requests, agree on the exact words before publishing the artwork. A seasonal slogan may change long before the printed cards run out."
+        },
+        {
+          "title": "Add a location when helpful",
+          "body": "Use a branch name in the subject when several pickup points share an inbox and staff need to know which one the visitor saw. Skip it when the address already identifies the branch."
+        },
+        {
+          "title": "Leave room for other requests",
+          "body": "A card that goes out with every purchase may lead to several kinds of email. An empty subject lets customers name the issue without first deleting a label meant for somebody else."
+        },
+        {
+          "title": "Don't promise a response",
+          "body": "Avoid putting Urgent or Same-day reply in the subject unless someone at the desk handles that expectation. Use the surrounding sign to state opening hours if timing is important."
+        },
+        {
+          "title": "Match the customer's words",
+          "body": "Use a term a customer can recognize, even if your work orders use a code for the same service. The subject of an email from the shoe-repair counter can say Heel repair instead of a stockroom shorthand."
+        },
+        {
+          "title": "Keep the case reference out",
+          "body": "If each customer has a different ticket number, don't put one person's number in the subject of a shared sign. Let the customer supply their own number when they write about an open job."
+        }
+      ]
+    },
+    {
+      "id": "message",
+      "title": "Prompt a useful message",
+      "body": "Can a QR code generate an email that helps you quote a repair? Use the message to ask for the one detail you need to start the conversation.",
+      "items": [
+        {
+          "title": "Ask what changes the answer",
+          "body": "A tailor might ask Which garment needs repair? rather than requesting measurements for every inquiry. That gives the desk enough information to ask a useful follow-up question without making the scan feel like paperwork."
+        },
+        {
+          "title": "Keep prompts readable",
+          "body": "Use plain text, not markup for bold headings, pictures, or a designed form. Make it clear where the sender should start writing; a short label ending in a colon works for a single detail."
+        },
+        {
+          "title": "Choose stable wording",
+          "body": "Don't embed today's appointment slots in a message meant to sit beside a front door. Put information that changes frequently on the sign if you can update it there without replacing the image."
+        },
+        {
+          "title": "Avoid unnecessary personal details",
+          "body": "Don't ask for a payment card, password, or sensitive account information in a draft prompt. If staff need private details later, they can explain what is needed and how to share it."
+        },
+        {
+          "title": "Trim before export",
+          "body": "More encoded text can make the pattern denser. Remove instructions that customers can read beside the image instead, especially if the image must fit on a small card with other contact details."
+        },
+        {
+          "title": "Don't make a blank look complete",
+          "body": "A line such as My order number is: can be sent without an answer. Phrase it as a request, and make sure staff know what to do when customers send a message with that detail missing."
+        },
+        {
+          "title": "Check language with a customer",
+          "body": "For a multilingual counter, ask someone who uses the translated service name to read your draft. Check that a request to repair an item hasn't become a request to replace it; a similar word can change the job."
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "title": "Plan for a fixed image",
+      "body": "The printed image keeps the data that went into it. A future change to the shop name, mailbox, or wording does not update a copy already in someone's hand.",
+      "items": [
+        {
+          "title": "Read it as a stranger",
+          "body": "Assume anyone who can read the code can also read the text you supplied. A staff reference number intended to stay internal does not become private just because it isn't printed in letters."
+        },
+        {
+          "title": "Mark where copies go",
+          "body": "Keep a list of places that use the image: the front counter, a box insert, or a poster at a shared pickup point. A replacement is easier when you know which copies you control."
+        },
+        {
+          "title": "Separate unrelated jobs",
+          "body": "If the returns desk and service counter have different instructions, keep their images in separate artwork files. Swapping them accidentally can create an inbox problem that the picture itself won't reveal."
+        },
+        {
+          "title": "Choose a fallback in print",
+          "body": "Add a readable contact instruction beside the image so a customer without a suitable scanner still knows how to reach the desk. Choose wording that makes sense even when read aloud over the phone."
+        },
+        {
+          "title": "Own the changeover",
+          "body": "When retiring a mailbox, ask whoever manages it whether old mail can still be handled during the transition. Decide how to deal with cards already given out before you close the old address."
+        },
+        {
+          "title": "Choose the right channel",
+          "body": "Use email when your desk can follow up after the customer leaves. If the customer needs someone to unlock a pickup cabinet while they are standing there, put the staffed contact method first instead."
+        },
+        {
+          "title": "Check detachable panels",
+          "body": "If a repair form has a tear-off receipt, decide which half the customer keeps. Put the contact instruction on that half so the customer can still find it when asking about the job from home."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "Hand off the file",
+      "body": "Download the PNG for the artwork. Treat the downloaded image as the source file rather than copying a picture of the tool from a browser tab.",
+      "steps": [
+        {
+          "title": "Name it for the job",
+          "body": "Include the location and purpose in the filename, such as north-counter-repairs. If two files are versions of one sign, keep the version in the name so a colleague can identify the current one."
+        },
+        {
+          "title": "Keep the approved wording",
+          "body": "In the artwork notes, record what the draft is meant to say. A colleague should be able to check a finished layout against that wording without guessing which message you wanted customers to see."
+        },
+        {
+          "title": "Place the original image",
+          "body": "Insert the file directly into the layout rather than stretching a screenshot to fit the space. Keep it square when resizing and leave the surrounding white space clear of borders and decorative elements."
+        },
+        {
+          "title": "Write the action beside it",
+          "body": "Use a line such as Scan to email the repair desk. Someone deciding between a service code and an unrelated payment code should be able to tell what each action does before opening their camera."
+        },
+        {
+          "title": "Compare the final artwork",
+          "body": "Ask the person approving the layout to open the version that will actually be sent to the printer. A source image scan cannot catch a file substitution that happens later in the layout."
+        },
+        {
+          "title": "Get a second reader",
+          "body": "Give the artwork to someone who didn't write the original draft. Ask them what they would expect to happen before they scan anything. If they expect a booking page or an immediate reply, change the instruction so it describes the email action."
+        },
+        {
+          "title": "Save the production notes",
+          "body": "Record the date and the job the artwork is for separately from the image filename. When someone asks for a second run from a shared folder, those notes help distinguish approved artwork from a designer's early experiment."
+        }
+      ]
+    },
+    {
+      "id": "print-check-hint",
+      "title": "Check a printed copy",
+      "body": "Before ordering a flyer run, put one sample at its intended scan distance. If a fold line could cross the image or the camera fails to open the draft, use the [print placement and troubleshooting guide](/new-page/)."
+    },
+    {
+      "id": "access",
+      "title": "Free and paid access",
+      "body": "Free generation runs in your browser. You can make 5 codes a day without signing in; after that, a free membership confirmed by email lets you continue.",
+      "items": [
+        {
+          "title": "Plus",
+          "body": "$5 a month or $50 a year, with usage per month: 300, saved batches: 20, seats: 1. 7-day local trial for new customers; workspace saving starts after payment."
+        },
+        {
+          "title": "Team",
+          "body": "$12 a month or $120 a year, with usage per month: 1500, saved batches: 100, seats: 5. See the [workspace plans](/pricing/) if colleagues need to work with the same batches."
+        },
+        {
+          "title": "Site ownership",
+          "body": "This is an independent site run by its owner."
+        }
+      ]
+    },
+    {
+      "id": "make-yours",
+      "title": "Make your code",
+      "body": "[Enter your recipient address](/#email-qr)."
     }
   ],
   "faq": [
     {
-      "question": "Is my text uploaded?",
-      "answer": "No. The code is built in your browser from what you type, so the address, subject and body stay on your device. Read the [privacy policy](/privacy/) for the few records the site does keep, such as a sign-in email."
+      "question": "Does this choose where my reply goes?",
+      "answer": "Reply to the incoming message in your own mail app as you would with another customer email. The outgoing reply uses your mail app's settings, not the QR image."
     },
     {
-      "question": "How many codes can I make for free?",
-      "answer": "You can make 5 codes a day without signing in, and the PNG has no watermark. After that, a free membership confirmed by email lets you continue. If you reprint often, the [paid plans](/pricing/) add saved batches."
+      "question": "Can I include a photo with a repair request?",
+      "answer": "A customer can attach their own photo in the mail app. The code itself does not attach a file. If a photo would help staff assess damage, ask for one in the instructions beside the image."
     },
     {
-      "question": "Will it scan on every phone?",
-      "answer": "Current iPhone and Android cameras read standard QR codes and open the mail app. Results still vary with print size, contrast and how much text you add, so scan a printed sample on both before a full run."
+      "question": "Why does a signature appear below my message?",
+      "answer": "The sender's mail app may add its usual signature. That is separate from the message text you supplied with the code."
     },
     {
-      "question": "Can I make the body a long message?",
-      "answer": "You can, but long text makes a crowded code that is harder to scan. Use a short subject and a one-line body, or none."
-    },
-    {
-      "question": "Something looks wrong. Who do I tell?",
-      "answer": "Write through the form on the [contact page](/contact/) with the address, subject and body you entered and what you expected to see."
+      "question": "Can a QR code generate an email that reaches my inbox every time?",
+      "answer": "There is no delivery guarantee. If you manage the destination, send a test from an account you control and check the inbox and junk folder. If the draft fields themselves look wrong, [write through the contact form](/contact/) with the expected and actual text, using non-sensitive sample details."
     }
   ],
   "schema": {
@@ -135,9 +276,8 @@
       {
         "@type": "SoftwareApplication",
         "name": "Can a QR Code Generate an Email",
+        "url": "https://qr2email.app/",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Web browser",
-        "description": "Make a static email QR code from a recipient, subject and body, and download it as a PNG.",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -149,18 +289,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is my text uploaded?",
+            "name": "Does this choose where my reply goes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The code is built in your browser from what you type."
+              "text": "Reply to the incoming message in your own mail app as you would with another customer email. The outgoing reply uses your mail app's settings, not the QR image."
             }
           },
           {
             "@type": "Question",
-            "name": "How many codes can I make for free?",
+            "name": "Can I include a photo with a repair request?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "5 a day without signing in, then a free email-confirmed membership."
+              "text": "A customer can attach their own photo in the mail app. The code itself does not attach a file. If a photo would help staff assess damage, ask for one in the instructions beside the image."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a signature appear below my message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sender's mail app may add its usual signature. That is separate from the message text you supplied with the code."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a QR code generate an email that reaches my inbox every time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no delivery guarantee. If you manage the destination, send a test from an account you control and check the inbox and junk folder. If the draft fields themselves look wrong, write through the contact form with the expected and actual text, using non-sensitive sample details."
             }
           }
         ]

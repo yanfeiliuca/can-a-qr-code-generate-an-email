@@ -1,77 +1,24 @@
 {
-  "title": "Can a QR Code Generate an Email: Terms of Service",
-  "description": "The rules for using the free email QR code tool and the Plus and Team plans: what you may make, what the site does not guarantee, and how to reach us.",
-  "h1": "Terms of service",
-  "heroText": "These terms cover the free email QR code tool and the paid Plus and Team plans. By using the site you agree to them.",
-  "ctas": [
-    {
-      "label": "Make an email QR code",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Terms of Service | Can a QR Code Generate an Email",
+  "description": "Read the terms for creating, distributing and testing email QR codes.",
+  "h1": "Terms of Service",
+  "heroText": "These terms apply when you use Can a QR Code Generate an Email, an independent site run by its owner.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-the-site-does",
-      "title": "What the site does",
-      "body": "The tool turns a recipient address, an optional subject line and an optional message body into a static mailto link QR code, and lets you download it as a PNG.",
-      "items": [
-        {
-          "title": "Nothing is sent",
-          "body": "Scanning the code opens an email draft in the scanner's own mail app. The site never sends the message, and the sender still presses send."
-        },
-        {
-          "title": "Independent site",
-          "body": "The site is run independently by its owner and is not affiliated with any email provider, phone maker or QR standards body."
-        }
-      ]
+      "id": "terms",
+      "title": "Using the tool",
+      "body": "Use addresses and message text you have permission to publish. Do not use the tool to create deceptive codes or direct unwanted messages to someone else’s inbox."
     },
     {
-      "id": "your-responsibilities",
-      "title": "Your responsibilities",
-      "body": "You decide what the code says and where it is used.",
-      "items": [
-        {
-          "title": "Lawful content",
-          "body": "Do not make codes that impersonate another person or business, collect messages for fraud or harassment, or point people to an address you do not control."
-        },
-        {
-          "title": "Check before you print",
-          "body": "Scan the finished code with a phone and confirm the draft shows the right recipient, subject and body before you print labels or signs. A downloaded PNG is not a print proof."
-        }
-      ]
+      "id": "testing",
+      "title": "Before you publish",
+      "body": "You are responsible for checking the code and the destination before sharing it. For billing disputes, see the [refund policy](/refund/) or [send a message](/contact/)."
     },
     {
-      "id": "plans-and-payment",
-      "title": "Plans and payment",
-      "body": "Plus costs $5 a month or $50 a year, with a 7-day free trial for new customers. Team costs $12 a month or $120 a year.",
-      "items": [
-        {
-          "title": "Renewal",
-          "body": "Paid plans renew each period until cancelled. Cancelling stops the next charge; the details are on the [refunds page](/refund/) and the plan limits on the [pricing page](/pricing/)."
-        }
-      ]
-    },
-    {
-      "id": "no-guarantees",
-      "title": "No guarantees",
-      "body": "The tool is provided as it is. Phones and mail apps differ in how they open a mailto link, so a code that works on one device can behave differently on another.",
-      "items": [
-        {
-          "title": "Liability",
-          "body": "To the extent the law allows, the site is not liable for lost messages, misprinted codes or business losses that follow from using a code."
-        },
-        {
-          "title": "Changes",
-          "body": "These terms may be updated. Continued use after an update means you accept the new version. Questions go through the [contact form](/contact/)."
-        }
-      ]
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "The site is not affiliated with, sponsored by or endorsed by the mail apps or other products it mentions."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Terms of service",
-    "url": "https://site.example/terms/"
-  }
+  ]
 }
