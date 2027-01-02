@@ -90,3 +90,6 @@ body .mailer .ss-primary[aria-disabled=true]{background:#d780a3;color:#291520;bo
 .ss-footer :is(a,strong,.wordmark){color:var(--ink)}.ss-header :focus-visible,.ss-footer :focus-visible,main :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 main a:not(.ss-primary){text-decoration:underline;text-underline-offset:.2em}.guide .jump{border-top:1px solid var(--line);padding-top:.8rem}.guide .jump a{font-weight:600}
 #print-placement{scroll-margin-top:1rem}
+.pricing .ss-plan-price{display:block}
+.pricing .ss-plan-period{line-height:1.4;font-size:1rem;white-space:normal;color:var(--ink)}
+@media(max-width:760px){.pricing .brief{width:100%}}
